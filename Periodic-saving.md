@@ -8,3 +8,5 @@ In addition to manual saves, SaveDesktop also allows you to save your desktop co
   - If "Monthly" is selected, SaveDesktop makes the backup on the first day of the month, e.g. May 1, June 1, December 1, etc. As with "Weekly", if the computer is not running on that day, SaveDesktop does not perform it the next day.
 - **Never**:
   - Nothing's happening
+
+_If you have any questions, you can use Github issues._
