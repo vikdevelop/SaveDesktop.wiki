@@ -12,4 +12,4 @@ Kromě ručního ukládání umožňuje SaveDesktop také periodické ukládán�
 ### Kam se ukládají soubory pravidelného ukládání?
 Soubory pravidelného ukládání jsou uloženy v adresáři `/home/user/Downloads/SaveDesktop/archives`.
 
-_Pokud máte nějaké dotazy, můžete nástroj pro nahlašování problémů GitHub._.
+_Pokud máte nějaké dotazy, můžete použít nástroj pro nahlašování problémů GitHub._.
