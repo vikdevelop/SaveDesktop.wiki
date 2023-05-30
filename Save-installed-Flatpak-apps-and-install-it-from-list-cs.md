@@ -6,4 +6,4 @@ Seznam aplikací Flatpak nainstalovaných v systémovém adresáři `/var/lib/fl
 ### Instalace aplikací Flatpak ze seznamu
 Po importu uloženého konfiguračního souboru a opětovném přihlášení se **na pozadí začnou instalovat aplikace Flatpak**.
 
-_Pokud máte nějaké dotazy, můžete použít Github issues._.
+_Pokud máte nějaké dotazy, můžete použít nástroj pro nahlašování problémů GitHub._.
