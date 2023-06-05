@@ -10,6 +10,6 @@ In addition to manual saves, SaveDesktop also allows you to save your desktop co
   - Nothing's happening
 
 ### Where are the periodic saving files stored?
-Periodic saving files are stored in `/home/user/Downloads/SaveDesktop/archives`.
+Default directory for periodic saving is `/home/user/Downloads/SaveDesktop/archives`, but you can choose custom directory.
 
 _If you have any questions, you can use Github issues._
