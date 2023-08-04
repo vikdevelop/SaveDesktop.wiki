@@ -1,4 +1,4 @@
-### How to works periodic saving in SaveDesktop?
+### How it works?
 In addition to manual saves, SaveDesktop also allows you to save your desktop configuration periodically. You can choose from the following options:
 - **Daily**: 
   - After logging into the system, SaveDesktop starts in the background and backs up the configuration. If you then log back in this day, it will not do it again, because it has already been created for that day.
@@ -11,5 +11,9 @@ In addition to manual saves, SaveDesktop also allows you to save your desktop co
 
 ### Where are the periodic saving files stored?
 Default directory for periodic saving is `/home/user/Downloads/SaveDesktop/archives`, but you can choose custom directory.
+
+### Filename format
+If you want to give periodic backup files names other than `config_{}`, you can set the filename format.
+The default name, as already mentioned, is `config_{}`. `{}` is a variable in SaveDesktop that sets the today date. If it's not there and the day of backup creation comes, SaveDesktop overwrite the original backup file with the new backup file. Otherwise, SaveDesktop creates a new backup file.
 
 _If you have any questions, you can use Github issues._
