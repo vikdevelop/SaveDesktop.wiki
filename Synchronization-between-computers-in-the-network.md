@@ -4,7 +4,7 @@ _THIS INSTRUCTIONS ARE RELATED TO VERSION 2.9, THAT IS STILL BETA VERSION._
 ## How to set up it?
 ### What's your needing?
 - static IP addresses of your devices that you want to sync (it is possible to set it in your router interface or system settings)
-- correct filename format (not to be there `{}`) to be able SaveDesktop will overwrite the original backup file with the new backup file, more info is [here](https://github.com/vikdevelop/SaveDesktop/wiki/Periodic-saving#filename-format)
+- correct periodic saving filename format (not to be there `{}`) to be able SaveDesktop will overwrite the original backup file with the new backup file, more info is [here](https://github.com/vikdevelop/SaveDesktop/wiki/Periodic-saving#filename-format)
 - if you want to select synchronization file from other than home folder, you need to allow access to file in Flatseal app for proper functionality (related to Flatpak (Sandbox) version)
 ### Set synchronization in SaveDesktop app
 On computer 1 and computer 2, open SaveDesktop application and switch to Sync page. On computer 1 click on button "Set up the sync file", select synchronization file and select periodic synchronization interval. Then copy the URL for synchronization and on computer 2, click on button "Connect with other computer" and enter copied URL for synchronization from computer 1.
