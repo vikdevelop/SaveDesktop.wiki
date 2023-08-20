@@ -1,6 +1,3 @@
-_THIS INSTRUCTIONS ARE RELATED TO VERSION 2.9, THAT IS STILL BETA VERSION._
-***
-
 ## How to set up it?
 ### What's your needing?
 - manually assigned IP addresses of your devices that you want to sync so that the IP address does not change every time the computer is turned on, it is possible to set up in your router settings:
