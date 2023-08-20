@@ -9,5 +9,3 @@
 
 <h2></h2>
 <h3><a href="https://github.com/vikdevelop/SaveDesktop/wiki/Synchronization-between-computers-in-the-network">Synchronization between computers in the network</a></h3>
-
-`v2.9 (beta)`
