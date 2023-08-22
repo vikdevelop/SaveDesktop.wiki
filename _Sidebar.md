@@ -1,0 +1,4 @@
+### Choose your language:
+| <a href="https://github.com/vikdevelop/SaveDesktop/wiki"><img src="https://www.startpage.com/av/proxy-image?piurl=https%3A%2F%2Fwiki2.railml.org%2Fimages%2Fb%2Fb8%2FUK_flag.png&sp=1692708215Tf84f525e1132cf893bebf2a65ceefe3e81be3e7f91e7d2cff5a46470f0eaefbe" width="128"></a> | <a href="https://github.com/vikdevelop/SaveDesktop/wiki/Domovsk%C3%A1-str%C3%A1nka"><img src="https://www.startpage.com/av/proxy-image?piurl=https%3A%2F%2Fwww.vlajky.eu%2Fvlajky%2F40%2Fcz.jpg&sp=1692708018T0de2a1598b96629633ace9bfba2f9160e11c739215afa31df939b9496011a401" width="128"></a> |
+| ------- | ------- |
+| English | Czech |
