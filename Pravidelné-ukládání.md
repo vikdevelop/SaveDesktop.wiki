@@ -15,3 +15,5 @@ Výchozí adresář pro pravidelné ukládání je `/home/user/Downloads/SaveDes
 ### Formát názvu souboru
 Pokud chcete dát souborům periodického ukládání jiné názvy než `config_{}`, můžete nastavit formát názvu souboru.
 Výchozí název, jak již bylo zmíněno, je `config_{}`. `{}` je proměnná v SaveDesktop, která nastavuje dnešní datum. Pokud tam není a nastane den vytvoření zálohy a existuje soubor zálohy s formátem názvu souboru nastaveným vaším formátem názvu souboru, SaveDesktop jej přepíše novým souborem zálohy. V opačném případě SaveDesktop vytvoří nový záložní soubor.
+
+_Máte-li jakékoliv otázky, můžete použít Github issues._
