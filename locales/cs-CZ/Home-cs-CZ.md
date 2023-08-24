@@ -1,11 +1,14 @@
-<h1><img src=https://github.com/vikdevelop/SaveDesktop/blob/main/flatpak/icons/io.github.vikdevelop.SaveDesktop.svg width="40" height="40"> SaveDesktop wiki</h1>
+<p align="center">
+    <img src=https://github.com/vikdevelop/SaveDesktop/blob/main/flatpak/icons/io.github.vikdevelop.SaveDesktop.svg width="128">
+    <h1>SaveDesktop wiki</h1>
+</p>
 
-<h2>Stránky:</h2>
+SaveDesktop je jednoduchá aplikace napsaná v Pythonu a používající knihovny GTK a LibAdwaita. Tato wiki slouží k objasnění některých funkcí aplikace (např. synchronizace mezi počítači).
 
-<h3><a href="https://github.com/vikdevelop/SaveDesktop/wiki/Periodic-saving-cs-CZ">Pravidelné ukládání</a></h3>
+Tuto wiki je možné překládat prostřednictvím [Weblate](https://hosted.weblate.org/projects/vikdevelop/savedesktop-github-wiki/). Soubory překladů najdete v [`translations/wiki`](https://github.com/vikdevelop/SaveDesktop/tree/main/translations/wiki).
 
-<h2></h2>
-<h3><a href="https://github.com/vikdevelop/SaveDesktop/wiki/Save-installed-Flatpak-apps-and-install-it-from-list-cs-CZ">Uložit nainstalované aplikace Flatpak a nainstalovat je ze seznamu</a></h3>
+Pro snadnější orientaci je k dispozici postranní panel, kde můžete přepínat mezi jednotlivými jazyky a stránkami. Kromě postranního panelu si můžete zobrazit jednotlivé stránky níže:
 
-<h2></h2>
-<h3><a href="https://github.com/vikdevelop/SaveDesktop/wiki/Synchronization-between-computers-in-the-network-cs-CZ">Synchronizace mezi počítači v síti</a></h3>
+>- [**Pravidelné ukládání**](https://github.com/vikdevelop/SaveDesktop/wiki/Periodic-saving-cs-CZ)
+>- [**Uložit nainstalované aplikace Flatpak a nainstalovat je ze seznamu**](https://github.com/vikdevelop/SaveDesktop/wiki/Save-installed-Flatpak-apps-and-install-it-from-list-cs-CZ)
+>- [**Synchronizace mezi počítači v síti**](https://github.com/vikdevelop/SaveDesktop/wiki/Synchronization-between-computers-in-the-network-cs-CZ)

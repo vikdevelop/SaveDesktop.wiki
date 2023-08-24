@@ -1,11 +1,14 @@
-<h1><img src=https://github.com/vikdevelop/SaveDesktop/blob/main/flatpak/icons/io.github.vikdevelop.SaveDesktop.svg width="40" height="40"> SaveDesktop wiki</h1>
+<p align="center">
+    <img src=https://github.com/vikdevelop/SaveDesktop/blob/main/flatpak/icons/io.github.vikdevelop.SaveDesktop.svg width="128">
+    <h1>SaveDesktop wiki</h1>
+</p>
 
-<h2>Pages:</h2>
+SaveDesktop is a simple application written in Python using GTK and LibAdwaita libraries. This wiki is used to explain some of the features of the application (e.g. synchronization between computers).
 
-<h3><a href="https://github.com/vikdevelop/SaveDesktop/wiki/Periodic-saving">Periodic Saving</a></h3>
+This wiki can be translated via [Weblate](https://hosted.weblate.org/projects/vikdevelop/savedesktop-github-wiki/). The translation files can be found in [`translations/wiki`](https://github.com/vikdevelop/SaveDesktop/tree/main/translations/wiki).
 
-<h2></h2>
-<h3><a href="https://github.com/vikdevelop/SaveDesktop/wiki/Save-installed-Flatpak-apps-and-install-it-from-list">Save installed Flatpak apps and install it from list</a></h3>
+For easier navigation, there is a sidebar where you can switch between languages and pages. In addition to the sidebar, you can view the individual pages below:
 
-<h2></h2>
-<h3><a href="https://github.com/vikdevelop/SaveDesktop/wiki/Synchronization-between-computers-in-the-network">Synchronization between computers in the network</a></h3>
+>- [Periodic saving](https://github.com/vikdevelop/SaveDesktop/wiki/Periodic-saving)
+>- [Save installed Flatpak apps and install it from list](https://github.com/vikdevelop/SaveDesktop/wiki/Save-installed-Flatpak-apps-and-install-it-from-list)
+>- [Synchronization between computers in the network](https://github.com/vikdevelop/SaveDesktop/wiki/Synchronization-between-computers-in-the-network)
