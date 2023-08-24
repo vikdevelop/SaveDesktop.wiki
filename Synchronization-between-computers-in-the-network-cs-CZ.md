@@ -1,3 +1,4 @@
+# Synchronizace mezi počítači v síti
 ### Co potřebujete?
 - ručně přiřazené IP adresy zařízení, které chcete synchronizovat, aby se IP adresa neměnila při každém zapnutí počítače, je možné nastavit v nastavení routeru:
   - [pro routery Asus](https://www.asus.com/support/FAQ/1000906/)
