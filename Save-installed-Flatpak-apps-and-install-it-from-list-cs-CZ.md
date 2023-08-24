@@ -1,3 +1,4 @@
+# 
 Od verze 2.5 umožňuje SaveDesktop ukládat nainstalované aplikace Flatpak a instalovat je ze seznamu. Jak to tedy funguje?
 
 ### Ukládání nainstalovaných aplikací Flatpak
