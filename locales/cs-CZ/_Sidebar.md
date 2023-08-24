@@ -4,4 +4,10 @@
 
 ***
 
+- [Pravidelné ukládání](https://github.com/vikdevelop/SaveDesktop/wiki/Periodic-saving-cs-CZ)
+- [Uložit nainstalované aplikace Flatpak a nainstalovat je ze seznamu](https://github.com/vikdevelop/SaveDesktop/wiki/Save-installed-Flatpak-apps-and-install-it-from-list-cs-CZ)
+- [Synchronizace mezi počítači v síti](https://github.com/vikdevelop/SaveDesktop/wiki/Synchronization-between-computers-in-the-network-cs-CZ)
+
+***
+
 🌎 [**`Lokalizovat SaveDesktop wiki (přes Weblate)`**](https://hosted.weblate.org/projects/vikdevelop/savedesktop-github-wiki/)

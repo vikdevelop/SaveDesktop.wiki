@@ -4,4 +4,10 @@
 
 ***
 
+[Periodic saving](https://github.com/vikdevelop/SaveDesktop/wiki/Periodic-saving)
+[Save installed Flatpak apps and install it from list](https://github.com/vikdevelop/SaveDesktop/wiki/Save-installed-Flatpak-apps-and-install-it-from-list)
+[Synchronization between computers in the network](https://github.com/vikdevelop/SaveDesktop/wiki/Synchronization-between-computers-in-the-network)
+
+***
+
 🌎 [**`Localize SaveDesktop wiki (via Weblate)`**](https://hosted.weblate.org/projects/vikdevelop/savedesktop-github-wiki/)
