@@ -3,9 +3,9 @@ Kromě ručního ukládání umožňuje SaveDesktop také pravidelné ukládán�
 - **Denně**: 
   - Po přihlášení do systému se SaveDesktop spustí na pozadí a zálohuje konfiguraci. Pokud se pak v tento den znovu přihlásíte, nebude to dělat znovu, protože pro tento den již byla vytvořena.
 - **Týdně**:
-  - Pokud je vybrána možnost "Týdenní", SaveDesktop provede zálohu konfigurace každé pondělí. Pokud počítač v tento den není spuštěn, SaveDesktop ji následující den neprovede.
+  - Pokud je vybrána možnost "Týdně", SaveDesktop provede zálohu konfigurace každé pondělí. Pokud počítač v tento den není spuštěn, SaveDesktop ji následující den neprovede.
 - **Měsíčně**:
-  - Pokud je vybrána možnost "Monthly", SaveDesktop provede zálohu první den v měsíci, např. 1. května, 1. června, 1. prosince atd. Stejně jako u "Weekly", pokud počítač v tento den není spuštěn, SaveDesktop ji následující den neprovede.
+  - Pokud je vybrána možnost "Měsíčně", SaveDesktop provede zálohu první den v měsíci, např. 1. května, 1. června, 1. prosince atd. Stejně jako u možnosti "Týdně", pokud počítač v tento den není spuštěn, SaveDesktop ji následující den neprovede.
 - **Nikdy**:
   - Nic se neděje
 
@@ -13,7 +13,7 @@ Kromě ručního ukládání umožňuje SaveDesktop také pravidelné ukládán�
 Výchozí adresář pro pravidelné ukládání je `/home/user/Downloads/SaveDesktop/archives`, ale můžete si zvolit vlastní adresář.
 
 ### Formát názvu souboru
-Pokud chcete dát souborům pravidelného ukládání jiné názvy než `config_{}`, můžete nastavit formát názvu souboru.
+Pokud chcete dát souborům pravidelného ukládání jiný název než `config_{}`, můžete nastavit formát názvu souboru.
 Výchozí název, jak již bylo zmíněno, je `config_{}`. `{}` je proměnná v SaveDesktop, která nastavuje dnešní datum. Pokud tam není a nastane den vytvoření zálohy a existuje soubor zálohy s formátem názvu souboru nastaveným vaším formátem názvu souboru, SaveDesktop jej přepíše novým souborem zálohy. V opačném případě SaveDesktop vytvoří nový záložní soubor.
 
 _Máte-li jakékoliv otázky, můžete použít Github issues._
