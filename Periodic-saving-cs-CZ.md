@@ -1,3 +1,4 @@
+# Pravidelné ukládání
 ### Jak to funguje?
 Kromě ručního ukládání umožňuje SaveDesktop také pravidelné ukládání konfigurace desktopového prostředí. Můžete si vybrat z následujících možností:
 - **Denně**: 
