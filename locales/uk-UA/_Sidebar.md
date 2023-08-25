@@ -1,0 +1,13 @@
+### Вибрати мову:
+| <a href="https://github.com/vikdevelop/SaveDesktop/wiki"><img src="https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/us.png"></a> | <a href="https://github.com/vikdevelop/SaveDesktop/wiki/Home-cs-CZ"><img src="https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/cz.png" width="84"></a> | <a href="https://github.com/vikdevelop/SaveDesktop/wiki/Home-uk-UA"><img src="https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/ua.png" width="84"></a> |
+| ------- | ------- | ------- |
+
+***
+
+- [Періодичне збереження](https://github.com/vikdevelop/SaveDesktop/wiki/Periodic-saving-uk-UA)
+- [Зберегти встановлені застосунки Flatpak і встановити його зі списку](https://github.com/vikdevelop/SaveDesktop/wiki/Save-installed-Flatpak-apps-and-install-it-from-list-uk-UA)
+- [Синхронізація між комп'ютерами в мережі](https://github.com/vikdevelop/SaveDesktop/wiki/Synchronization-between-computers-in-the-network-uk-UA)
+
+***
+
+🌎 [**`Локалізувати SaveDesktop wiki (через Weblate)`**](https://hosted.weblate.org/projects/vikdevelop/savedesktop-github-wiki/)
