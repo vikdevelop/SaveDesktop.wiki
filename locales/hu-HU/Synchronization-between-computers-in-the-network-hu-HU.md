@@ -1,3 +1,4 @@
+# Synchronization between computers in the network
 ## How to set up it?
 ### What's your needing?
 - manually assigned IP addresses of your devices that you want to sync so that the IP address does not change every time the computer is turned on, it is possible to set up in your router settings:
@@ -21,4 +22,4 @@ You can choose between the following items:
 - Weekly (synchronization takes place every Tuesday)
 - Monthly (synchronization takes place every second day in the month)
 
-_If you have any questions, you can use GitHub issues._
+_Ha bármi kérdésed lenne, használd a Github Issues-t._

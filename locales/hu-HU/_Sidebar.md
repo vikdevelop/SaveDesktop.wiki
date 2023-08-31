@@ -5,7 +5,7 @@
 
 ***
 
-- [Periodic saving](https://github.com/vikdevelop/SaveDesktop/wiki/Periodic-saving-hu-HU)
+- [Időszakos mentés](https://github.com/vikdevelop/SaveDesktop/wiki/Periodic-saving-hu-HU)
 - [Save installed Flatpak apps and install it from list](https://github.com/vikdevelop/SaveDesktop/wiki/Save-installed-Flatpak-apps-and-install-it-from-list-hu-HU)
 - [Synchronization between computers in the network](https://github.com/vikdevelop/SaveDesktop/wiki/Synchronization-between-computers-in-the-network-hu-HU)
 
