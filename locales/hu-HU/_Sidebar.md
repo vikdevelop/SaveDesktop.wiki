@@ -1,0 +1,15 @@
+### Nyelv kiválasztása:
+| <a href="https://github.com/vikdevelop/SaveDesktop/wiki"><img src="https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/us.png"></a> | <a href="https://github.com/vikdevelop/SaveDesktop/wiki/Home-cs-CZ"><img src="https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/cz.png" width="84"></a> | <a href="https://github.com/vikdevelop/SaveDesktop/wiki/Home-uk-UA"><img src="https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/ua.png" width="84"></a> |
+| ------- | ------- | ------- |
+| <a href="https://github.com/vikdevelop/SaveDesktop/wiki/Home-it-IT"><img src="https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/it.png" width="84"></a> | <a href="https://github.com/vikdevelop/SaveDesktop/wiki/Home-hu-HU"><img src="https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/hu.png" width="100"></a>
+
+***
+
+- [Periodic saving](https://github.com/vikdevelop/SaveDesktop/wiki/Periodic-saving-hu-HU)
+- [Save installed Flatpak apps and install it from list](https://github.com/vikdevelop/SaveDesktop/wiki/Save-installed-Flatpak-apps-and-install-it-from-list-hu-HU)
+- [Synchronization between computers in the network](https://github.com/vikdevelop/SaveDesktop/wiki/Synchronization-between-computers-in-the-network-hu-HU)
+
+***
+
+🌎 [**`Honosítsd a SaveDesktop wiki oldalt (a Weblate-n)`**](https://hosted.weblate.org/projects/vikdevelop/savedesktop-github-wiki/)
+
