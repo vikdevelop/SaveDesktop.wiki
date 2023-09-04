@@ -10,5 +10,5 @@ This wiki can be translated via [Weblate](https://hosted.weblate.org/projects/vi
 For easier navigation, there is a sidebar where you can switch between languages and pages. In addition to the sidebar, you can view the individual pages below:
 
 >- [Időszakos mentés](https://github.com/vikdevelop/SaveDesktop/wiki/Periodic-saving-hu-HU)
->- [Save installed Flatpak apps and install it from list](https://github.com/vikdevelop/SaveDesktop/wiki/Save-installed-Flatpak-apps-and-install-it-from-list-hu-HU)
->- [Synchronization between computers in the network](https://github.com/vikdevelop/SaveDesktop/wiki/Synchronization-between-computers-in-the-network-hu-HU)
+>- [Telepített Flatpak alkalmazások mentése és listából telepítése](https://github.com/vikdevelop/SaveDesktop/wiki/Save-installed-Flatpak-apps-and-install-it-from-list-hu-HU)
+>- [Azonos hálózaton lévő számítógépek szinkronizálása](https://github.com/vikdevelop/SaveDesktop/wiki/Synchronization-between-computers-in-the-network-hu-HU)
