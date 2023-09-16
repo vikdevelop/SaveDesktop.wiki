@@ -21,5 +21,6 @@
 - Щодня
 - Щотижня (синхронізація відбувається щовівторка)
 - Щомісяця (синхронізація відбувається кожен другий день місяця)
+- Manually (it is possible to sync configuration from the menu in the header bar by clicking on the three dots)
 
 _Якщо у вас виникли запитання, ви можете скористатися проблемами GitHub._

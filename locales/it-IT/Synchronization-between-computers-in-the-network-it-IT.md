@@ -21,5 +21,6 @@ Puoi scegliere tra i seguenti articoli:
 - Quotidiano
 - Settimanale (la sincronizzazione avviene ogni martedì)
 - Mensile (la sincronizzazione avviene ogni secondo giorno del mese)
+- Manually (it is possible to sync configuration from the menu in the header bar by clicking on the three dots)
 
 _Se hai domande, puoi usare GitHub issues._

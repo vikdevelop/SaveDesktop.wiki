@@ -21,5 +21,6 @@ You can choose between the following items:
 - Daily
 - Weekly (synchronization takes place every Tuesday)
 - Monthly (synchronization takes place every second day in the month)
+- Manually (it is possible to sync configuration from the menu in the header bar by clicking on the three dots)
 
 _Ha bármi kérdésed lenne, használd a Github Issues-t._
