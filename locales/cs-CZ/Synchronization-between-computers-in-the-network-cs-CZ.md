@@ -20,3 +20,4 @@ Můžete si vybrat mezi následujícími položkami:
 - Denně
 - Týdně (synchronizace probíhá každé úterý)
 - Měsíčně (synchronizace probíhá každý druhý den v měsíci)
+- Ručně (je možné synchronizovat konfiguraci z menu v záhlaví kliknutím na tři tečky)
