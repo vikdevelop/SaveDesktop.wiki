@@ -21,3 +21,5 @@ Můžete si vybrat mezi následujícími položkami:
 - Týdně (synchronizace probíhá každé úterý)
 - Měsíčně (synchronizace probíhá každý druhý den v měsíci)
 - Ručně (je možné synchronizovat konfiguraci z menu v záhlaví kliknutím na tři tečky)
+
+_Máte-li jakékoliv otázky, můžete použít Github issues._
