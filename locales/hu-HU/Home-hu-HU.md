@@ -3,11 +3,11 @@
     <h1>SaveDesktop wiki</h1>
 </p>
 
-SaveDesktop is a simple application written in Python using GTK and LibAdwaita libraries. This wiki is used to explain some of the features of the application (e.g. synchronization between computers).
+A SaveDesktop egy egyszerű alkalmazás, amelyet Python nyelven írtak GTK és LibAdwaita könyvtárak használatával. Ez a wiki az alkalmazás egyes funkcióinak magyarázatára szolgál (például a számítógépek közötti szinkronizálás).
 
-This wiki can be translated via [Weblate](https://hosted.weblate.org/projects/vikdevelop/savedesktop-github-wiki/). The translation files can be found in [`translations/wiki`](https://github.com/vikdevelop/SaveDesktop/tree/main/translations/wiki).
+Ez a wiki a [Weblate](https://hosted.weblate.org/projects/vikdevelop/savedesktop-github-wiki/) segítségével lefordítható. A fordítási fájlok a [`translations/wiki`](https://github.com/vikdevelop/SaveDesktop/tree/main/translations/wiki) helyen találhatók.
 
-For easier navigation, there is a sidebar where you can switch between languages and pages. In addition to the sidebar, you can view the individual pages below:
+A könnyebb navigáció érdekében az oldalsávon válthatunk a nyelvek és az oldalak között. Az oldalsávon kívül az alábbi oldalakat tekinthetőek meg még:
 
 >- [Időszakos mentés](https://github.com/vikdevelop/SaveDesktop/wiki/Periodic-saving-hu-HU)
 >- [Telepített Flatpak alkalmazások mentése és listából telepítése](https://github.com/vikdevelop/SaveDesktop/wiki/Save-installed-Flatpak-apps-and-install-it-from-list-hu-HU)

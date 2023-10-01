@@ -1,26 +1,25 @@
 # Azonos hálózaton lévő számítógépek szinkronizálása
-## How to set up it?
-### What's your needing?
-- manually assigned IP addresses of your devices that you want to sync so that the IP address does not change every time the computer is turned on, it is possible to set up in your router settings:
-  - [for Asus routers](https://www.asus.com/support/FAQ/1000906/)
-  - [for Tp-link routers](https://www.tp-link.com/us/support/faq/170/)
-  - [for Tenda routers](https://www.tendacn.com/faq/3264.html)
-  - [for Netgear routers](https://kb.netgear.com/25722/How-do-I-reserve-an-IP-address-on-my-NETGEAR-router)
-  - if you don't have the above routers, open your router settings (URL: [192.168.1.1](http://192.168.1.1) or related) and search in the DHCP server section something in the shape of "Manually assign an IP to the DHCP list" or "Static IP", etc.
-- if you want to select synchronization file from other than home folder, you need to allow access to file in Flatseal app for proper functionality (related to Flatpak (Sandbox) version)
-- check if the folder for periodic saving is same as folder for synchronization file
-### Set synchronization in SaveDesktop app
-On computer 1 and computer 2, open SaveDesktop application and switch to Sync page. On computer 1 click on button "Set up the sync file", select synchronization file and select periodic synchronization interval. Then copy the URL for synchronization and on computer 2, click on button "Connect with other computer" and enter copied URL for synchronization from computer 1.
+## Hogyan állítsd be?
+### Mire lesz szükséged?
+- a szinkronizálni kívánt eszközökhöz manuálisan hozzárendelt IP címek, amely biztosítja, hogy az IP cím nem változik meg minden alkalommal, amikor a számítógépet bekapcsolod. Ezt a router beállításaiban lehetséges:
+  - [Asus router esetén](https://www.asus.com/support/FAQ/1000906/)
+  - [Tp-link router esetén](https://www.tp-link.com/us/support/faq/170/)
+  - [Tenda router esetén](https://www.tendacn.com/faq/3264.html)
+  - [Netgear router esetén](https://kb.netgear.com/25722/How-do-I-reserve-an-IP-address-on-my-NETGEAR-router)
+  - más márkák esetén, nyisd meg a router admin oldalát (URL: [192.168.1.1](http://192.168.1.1) or related) és a DHCP szerver résznél keress az alábbiakhoz hasonló beállításokat, mint "IP mmanuális hozzárendelése DHCP listához" vagy "Statikus IP", stb.
+- ha a szinkronizálási fájlt nem a saját mappából szeretnéd kiválasztani, akkor a megfelelő működés érdekében engedélyezned kell a hozzáférést a fájlhoz a Flatseal alkalmazásban (a Flatpak (Sandbox) verzióhoz kapcsolódóan)
+- ellenőrizd, hogy az időszakos mentés mappája megegyezik-e a szinkronizálási fájl mappájával
+### Állítsa be a szinkronizálást a SaveDesktop alkalmazásban
+Az 1-es és a 2-es számítógépen nyisd meg a SaveDesktop alkalmazást és válts a Szinkronizálás oldalra. Az 1-es számítógépen kattints a "Szinkronizálási fájl beállítása" gombra, válaszd ki a szinkronizálási fájlt és az időszakos szinkronizálási intervallumot. Ezután másoljd ki az URL-t a szinkronizáláshoz, majd a 2-es számítógépen kattints a "Csatlakozás másik számítógéppel" gombra és írd be a kimásolt URL-t az 1-es számítógépről történő szinkronizáláshoz.
 
-If you want to sync DE configuration from computer 2 to computer 1, follow the same procedure.
+Ha szinkronizálni szeretnéd az asztali környezet konfigurációját a 2-es számítógépről az 1-es számítógépre, kövesd ugyanezt az eljárást.
 
-**For the changes to take effect, it is necessary to logout from system**
+**A módosítások életbe lépéséhez ki kell jelentkezni a rendszerből**
 
-## Periodic synchronization
-You can choose between the following items:
-- Daily
-- Weekly (synchronization takes place every Tuesday)
-- Monthly (synchronization takes place every second day in the month)
-- Manually (it is possible to sync configuration from the menu in the header bar by clicking on the three dots)
+## Időszakos szinkronizálás
+Az alábbi tételek közül választhatsz:
+- Naponta
+- Hetente (a szinkronizálás minden kedden történik)
+- Havonta (a szinkronizálás a hónap minden második napján történik)
 
 _Ha bármi kérdésed lenne, használd a Github Issues-t._
