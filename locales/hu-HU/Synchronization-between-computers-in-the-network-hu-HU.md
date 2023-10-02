@@ -1,12 +1,13 @@
 # Azonos hálózaton lévő számítógépek szinkronizálása
 ## Hogyan állítsd be?
 ### Mire lesz szükséged?
-- a szinkronizálni kívánt eszközökhöz manuálisan hozzárendelt IP címek, amely biztosítja, hogy az IP cím nem változik meg minden alkalommal, amikor a számítógépet bekapcsolod. Ezt a router beállításaiban lehetséges:
+- a szinkronizálni kívánt eszközökhöz manuálisan hozzárendelt IP címek, amely biztosítja, hogy az IP cím nem változik meg minden alkalommal, amikor a számítógépet bekapcsolod. Ezt a router beállításaiban lehetséges (or [from terminal](https://www.wikihow.com/Assign-an-IP-Address-on-a-Linux-Computer)):
   - [Asus router esetén](https://www.asus.com/support/FAQ/1000906/)
   - [Tp-link router esetén](https://www.tp-link.com/us/support/faq/170/)
   - [Tenda router esetén](https://www.tendacn.com/faq/3264.html)
   - [Netgear router esetén](https://kb.netgear.com/25722/How-do-I-reserve-an-IP-address-on-my-NETGEAR-router)
   - más márkák esetén, nyisd meg a router admin oldalát (URL: [192.168.1.1](http://192.168.1.1) or related) és a DHCP szerver résznél keress az alábbiakhoz hasonló beállításokat, mint "IP mmanuális hozzárendelése DHCP listához" vagy "Statikus IP", stb.
+  - if you don't want to set the IP address manually from the router interface, and if you have a printer and installed `system-config-printer` package, check if you ticked the option "Shared" by clicking Printer tab on the header bar. If not, please tick it and reboot the system. [Here](https://github-production-user-asset-6210df.s3.amazonaws.com/83600218/272054218-ff17c19b-98f5-41fe-8f34-40de275f0da4.png) is a screenshot, what it's supposed to look like
 - ha a szinkronizálási fájlt nem a saját mappából szeretnéd kiválasztani, akkor a megfelelő működés érdekében engedélyezned kell a hozzáférést a fájlhoz a Flatseal alkalmazásban (a Flatpak (Sandbox) verzióhoz kapcsolódóan)
 - ellenőrizd, hogy az időszakos mentés mappája megegyezik-e a szinkronizálási fájl mappájával
 ### Állítsa be a szinkronizálást a SaveDesktop alkalmazásban

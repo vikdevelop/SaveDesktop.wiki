@@ -1,11 +1,12 @@
 # Synchronizace mezi počítači v síti
 ### Co potřebujete?
-- ručně přiřazené IP adresy zařízení, které chcete synchronizovat, aby se IP adresa neměnila při každém zapnutí počítače, je možné nastavit v nastavení routeru:
+- ručně přiřazené IP adresy zařízení, které chcete synchronizovat, aby se IP adresa neměnila při každém zapnutí počítače, je možné nastavit v nastavení routeru  (or [from terminal](https://www.wikihow.com/Assign-an-IP-Address-on-a-Linux-Computer)):
   - [pro routery Asus](https://www.asus.com/support/FAQ/1000906/)
   - [pro routery Tp-link](https://www.tp-link.com/us/support/faq/170/)
   - [pro routery Tenda](https://www.tendacn.com/faq/3264.html)
   - [pro routery Netgear](https://kb.netgear.com/25722/How-do-I-reserve-an-IP-address-on-my-NETGEAR-router)
   - pokud výše uvedené routery nemáte, otevřete nastavení routeru (URL: [192.168.1.1](http://192.168.1.1) nebo příbuzné) a v části DHCP serveru vyhledejte něco ve tvaru "Manually assign an IP to the DHCP list" nebo "Static IP" apod.
+  - if you don't want to set the IP address manually from the router interface, and if you have a printer and installed `system-config-printer` package, check if you ticked the option "Shared" by clicking Printer tab on the header bar. If not, please tick it and reboot the system. [Here](https://github-production-user-asset-6210df.s3.amazonaws.com/83600218/272054218-ff17c19b-98f5-41fe-8f34-40de275f0da4.png) is a screenshot, what it's supposed to look like.
 - pokud chcete vybrat synchronizační soubor z jiné než domovské složky, musíte pro správnou funkčnost povolit přístup k souboru v aplikaci Flatseal (souvisí s verzí Flatpak (Sandbox))
 - zkontrolujte, zda je složka pro pravidelné ukládání stejná jako složka pro synchronizační soubor.
 ### Nastavení synchronizace v aplikaci SaveDesktop
