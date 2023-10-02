@@ -9,6 +9,6 @@ SaveDesktop — простий застосунок, написаний на Pyt
 
 Для полегшення навігації існує бічна панель, на якій можна перемикатися між мовами та сторінками. На додачу до бічної панелі, ви можете переглянути окремі сторінки нижче:
 
->- [**Періодичне збереження**](https://github.com/vikdevelop/SaveDesktop/wiki/Periodic-saving-uk-UA)
->- [**Зберегти встановлені застосунки Flatpak і встановити його зі списку**](https://github.com/vikdevelop/SaveDesktop/wiki/Save-installed-Flatpak-apps-and-install-it-from-list-uk-UA)
->- [**Синхронізація між комп'ютерами в мережі**](https://github.com/vikdevelop/SaveDesktop/wiki/Synchronization-between-computers-in-the-network-uk-UA)
+>- [Періодичне збереження](https://github.com/vikdevelop/SaveDesktop/wiki/Periodic-saving-uk-UA)
+>- [Зберегти встановлені застосунки Flatpak і встановити його зі списку](https://github.com/vikdevelop/SaveDesktop/wiki/Save-installed-Flatpak-apps-and-install-it-from-list-uk-UA)
+>- [Синхронізація між комп'ютерами в мережі](https://github.com/vikdevelop/SaveDesktop/wiki/Synchronization-between-computers-in-the-network-uk-UA)

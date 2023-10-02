@@ -9,6 +9,6 @@ Tuto wiki je možné překládat prostřednictvím [Weblate](https://hosted.webl
 
 Pro snadnější orientaci je k dispozici postranní panel, kde můžete přepínat mezi jednotlivými jazyky a stránkami. Kromě postranního panelu si můžete zobrazit jednotlivé stránky níže:
 
->- [**Pravidelné ukládání**](https://github.com/vikdevelop/SaveDesktop/wiki/Periodic-saving-cs-CZ)
->- [**Uložit nainstalované aplikace Flatpak a nainstalovat je ze seznamu**](https://github.com/vikdevelop/SaveDesktop/wiki/Save-installed-Flatpak-apps-and-install-it-from-list-cs-CZ)
->- [**Synchronizace mezi počítači v síti**](https://github.com/vikdevelop/SaveDesktop/wiki/Synchronization-between-computers-in-the-network-cs-CZ)
+>- [Pravidelné ukládání](https://github.com/vikdevelop/SaveDesktop/wiki/Periodic-saving-cs-CZ)
+>- [Uložit nainstalované aplikace Flatpak a nainstalovat je ze seznamu](https://github.com/vikdevelop/SaveDesktop/wiki/Save-installed-Flatpak-apps-and-install-it-from-list-cs-CZ)
+>- [Synchronizace mezi počítači v síti](https://github.com/vikdevelop/SaveDesktop/wiki/Synchronization-between-computers-in-the-network-cs-CZ)
