@@ -1,6 +1,6 @@
 ## How to set up it?
 ### What's your needing?
-- manually assigned IP addresses of your devices that you want to sync so that the IP address does not change every time the computer is turned on, it is possible to set up in your router settings (or [from terminal](https://www.wikihow.com/Assign-an-IP-Address-on-a-Linux-Computer)):
+- manually assigned IP addresses of your devices that you want to sync so that the IP address does not change every time the computer is turned on, it is possible to set up in your router settings:
   - [for Asus routers](https://www.asus.com/support/FAQ/1000906/)
   - [for Tp-link routers](https://www.tp-link.com/us/support/faq/170/)
   - [for Tenda routers](https://www.tendacn.com/faq/3264.html)

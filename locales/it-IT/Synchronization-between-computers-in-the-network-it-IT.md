@@ -1,7 +1,7 @@
 # Sincronizzazione tra computer in rete
 ## Come configurarlo?
 ### Di cosa hai bisogno?
-- Assegnare manualmente gli indirizzi IP dei dispositivi che si desidera sincronizzare in modo che l'indirizzo IP non cambi ogni volta che si accende il computer, è possibile configurare nelle impostazioni del router (or [from terminal](https://www.wikihow.com/Assign-an-IP-Address-on-a-Linux-Computer)):
+- Assegnare manualmente gli indirizzi IP dei dispositivi che si desidera sincronizzare in modo che l'indirizzo IP non cambi ogni volta che si accende il computer, è possibile configurare nelle impostazioni del router:
    - [per router Asus](https://www.asus.com/support/FAQ/1000906/)
    - [per router Tp-link](https://www.tp-link.com/us/support/faq/170/)
    - [per router Tenda](https://www.tendacn.com/faq/3264.html)

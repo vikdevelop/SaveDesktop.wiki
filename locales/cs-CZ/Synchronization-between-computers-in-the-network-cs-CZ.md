@@ -1,6 +1,6 @@
 # Synchronizace mezi počítači v síti
 ### Co potřebujete?
-- ručně přiřazené IP adresy zařízení, které chcete synchronizovat, aby se IP adresa neměnila při každém zapnutí počítače, je možné nastavit v nastavení routeru  (or [from terminal](https://www.wikihow.com/Assign-an-IP-Address-on-a-Linux-Computer)):
+- ručně přiřazené IP adresy zařízení, které chcete synchronizovat, aby se IP adresa neměnila při každém zapnutí počítače, je možné nastavit v nastavení routeru:
   - [pro routery Asus](https://www.asus.com/support/FAQ/1000906/)
   - [pro routery Tp-link](https://www.tp-link.com/us/support/faq/170/)
   - [pro routery Tenda](https://www.tendacn.com/faq/3264.html)

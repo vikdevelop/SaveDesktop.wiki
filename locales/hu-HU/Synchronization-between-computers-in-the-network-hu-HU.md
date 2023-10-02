@@ -1,7 +1,7 @@
 # Azonos hálózaton lévő számítógépek szinkronizálása
 ## Hogyan állítsd be?
 ### Mire lesz szükséged?
-- a szinkronizálni kívánt eszközökhöz manuálisan hozzárendelt IP címek, amely biztosítja, hogy az IP cím nem változik meg minden alkalommal, amikor a számítógépet bekapcsolod. Ezt a router beállításaiban lehetséges (or [from terminal](https://www.wikihow.com/Assign-an-IP-Address-on-a-Linux-Computer)):
+- a szinkronizálni kívánt eszközökhöz manuálisan hozzárendelt IP címek, amely biztosítja, hogy az IP cím nem változik meg minden alkalommal, amikor a számítógépet bekapcsolod. Ezt a router beállításaiban lehetséges:
   - [Asus router esetén](https://www.asus.com/support/FAQ/1000906/)
   - [Tp-link router esetén](https://www.tp-link.com/us/support/faq/170/)
   - [Tenda router esetén](https://www.tendacn.com/faq/3264.html)
