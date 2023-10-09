@@ -1,0 +1,16 @@
+### Select language:
+| <a href="https://github.com/vikdevelop/SaveDesktop/wiki"><img src="https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/us.png" title="English"></a> | <a href="https://github.com/vikdevelop/SaveDesktop/wiki/Home-cs-CZ"><img src="https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/cz.png" width="84" title="Czech"></a> | <a href="https://github.com/vikdevelop/SaveDesktop/wiki/Home-uk-UA"><img src="https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/ua.png" width="84" title="Ukrainian"></a> |
+| ------- | ------- | ------- |
+| <a href="https://github.com/vikdevelop/SaveDesktop/wiki/Home-it-IT"><img src="https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/it.png" width="84" title="Italian"></a> | <a href="https://github.com/vikdevelop/SaveDesktop/wiki/Home-hu-HU"><img src="https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/hu.png" width="100" title="Hungarian"></a> | <a href="https://github.com/vikdevelop/SaveDesktop/wiki/Home-nl-NL"><img src="https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/nl.png" width="82" title="Dutch"></a> 
+| <a href="https://github.com/vikdevelop/SaveDesktop/wiki/Home-fr-FR"><img src="https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/fr.png" width="82" title="French"></a>
+
+***
+
+- [Sauvegardes régulière](https://github.com/vikdevelop/SaveDesktop/wiki/Periodic-saving-fr-FR)
+- [Save installed Flatpak apps and install it from list](https://github.com/vikdevelop/SaveDesktop/wiki/Save-installed-Flatpak-apps-and-install-it-from-list-fr-FR)
+- [Synchronization between computers in the network](https://github.com/vikdevelop/SaveDesktop/wiki/Synchronization-between-computers-in-the-network-fr-FR)
+
+***
+
+🌎 [**`Localize SaveDesktop wiki (via Weblate)`**](https://hosted.weblate.org/projects/vikdevelop/savedesktop-github-wiki/)
+
