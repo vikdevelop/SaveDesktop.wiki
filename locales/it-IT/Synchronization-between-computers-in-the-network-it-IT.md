@@ -1,10 +1,10 @@
 # Sincronizzazione tra computer in rete
 ## Come configurarlo?
 ### Di cosa hai bisogno?
-**On computer 1:**
-- Assegnare manualmente gli indirizzi IP dei dispositivi che si desidera sincronizzare in modo che l'indirizzo IP non cambi ogni volta che si accende il computer. It is possible to set it via:
+**Sul computer 1:**
+- assegna manualmente gli indirizzi IP dei tuoi dispositivi che desideri sincronizzare in modo che l'indirizzo IP non cambi ogni volta che accendi il computer. E' possibile impostarlo tramite:
 
-   **Router settings:**
+   **Impostazioni del router:**
    - [per router Asus](https://www.asus.com/support/FAQ/1000906/)
    - [per router Tp-link](https://www.tp-link.com/us/support/faq/170/)
    - [per router Tenda](https://www.tendacn.com/faq/3264.html)
@@ -17,8 +17,8 @@
 - se si desidera selezionare un file di sincronizzazione da una cartella diversa dalla cartella Home, è necessario consentire l'accesso al file nell'app Flatseal per il corretto funzionamento (relativo alla versione Flatpak (Sandbox))
 - controlla se la cartella per il salvataggio periodico è la stessa cartella per il file di sincronizzazione
 
-**On computer 2:**
-- Check if you are connected to the same network as computer 1.
+**Sul computer 2:**
+- Controlla se sei connesso alla stessa rete del computer 1.
 
 ### Imposta la sincronizzazione nell'app SaveDesktop
 Sul computer 1 e sul computer 2, apri l'applicazione SaveDesktop e passa alla pagina di sincronizzazione. Sul computer 1 fare clic sul pulsante "Imposta file di sincronizzazione", selezionare il file di sincronizzazione e selezionare l'intervallo di sincronizzazione periodica. Quindi copia l'URL per la sincronizzazione e sul computer 2, fai clic sul pulsante "Connetti con un altro computer" e inserisci l'URL copiato per la sincronizzazione dal computer 1.
