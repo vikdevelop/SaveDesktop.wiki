@@ -17,4 +17,4 @@ La carpeta per defecte d'emmagatzematge és `/home/user/Baixades/SaveDesktop/arc
 Si voleu crear còpies automàtiques amb altre nom diferent a `config_{}`, podeu fer-ho sense cap mena de problema.
 El nom per defecte, com s'ha esmenat és `config_{}`. `{}` és una variable del SaveDesktop que assigna la data del dia actual. Si s'omet aquesta variable, arriba el dia de la còpia automàtica i ja existeix un fitxer amb el mateix nom, el SaveDesktop el sobreescriurà amb la configuració actual. En cas contrari, el SaveDesktop crea un fitxer nou de còpia.
 
-_If you have any questions, you can use Github issues._
+_Si teniu cap dubte, utilitzeu el notificador d'incidències del GitHub._

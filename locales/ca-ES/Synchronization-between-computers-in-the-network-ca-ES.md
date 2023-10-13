@@ -12,26 +12,27 @@
   - Si no teniu cap d'aquests fabricants, proveu accedint des d'un navegador com ara el Firefox a l'adreça del vostre dispositiu (URL: [192.168.1.1](http://192.168.1.1) o similars) i cerqueu dins la secció *DHCP* quelcom semblant a «IP estàtica», «exclusió DHCP», etc. O bé contacteu amb el fabricant de l'aparell o el proveïdor de la vostra connexió a Internet.
 
   **`system-config-printer` package:**
-  - if you don't want to set the IP address manually from the router interface, and if you have a printer and have installed `system-config-printer` package, check if you ticked the option "Shared" by clicking the Printer tab on the header bar. If not, please tick it and reboot the system. [Here](https://github-production-user-asset-6210df.s3.amazonaws.com/83600218/272054218-ff17c19b-98f5-41fe-8f34-40de275f0da4.png) is a screenshot, what it's supposed to look like.
-- if you want to select a synchronization file from another folder than your home folder, you need to allow access to the file in the Flatseal app for proper functionality (related to the Flatpak (Sandbox) version)
-- check if the folder for periodic saving is the same as the folder for the synchronization file
+  - Si no voleu assignar una IP manual a l'encaminador i teniu una impressora instal·lada al vostre sistema, a més del paquet `system-config-printer`, verifiqueu que l'opció «Compartida» està activada al panell principal de la impressora. En cas contrari, activeu aquesta opció i reinicieu el sistema. [Aquí](https://raw.githubusercontent.com/BennyBeat/SaveDesktop/1602010b7ef88f3fb0eb1010af33571f0c548eb3/translations/wiki/ca-Printer.png) teniu una captura de pantalla amb la configuració idònia.
+- Si voleu seleccionar altre fitxer de sincronització diferent del de la vostra carpeta d'usuari, habiliteu els permisos al SaveDesktop mitjançant l'aplicació Flatseal (relatiu a les restriccions en la versió Flatpak)
+- Verifiqueu si la carpeta de còpies automàtiques és la mateixa que la utilitzada per al fitxer de sincronització
 
-**On computer 2:**
-- Check if you are connected to the same network as computer 1.
+**A l'ordinador 2:**
+- Verifiqueu que està connectat a la mateixa xarxa que l'ordinador 1.
 
-### Set synchronization in the SaveDesktop app
-On computer 1 and 2, open the SaveDesktop application and switch to the Sync page. On computer 1, click on the button "Set up the sync file", select the synchronization file, and select a periodic synchronization interval. Then copy the URL for synchronization, and on computer 2, click on the button "Connect with other computer" and enter the copied URL for synchronization from computer 1.
+### Configuració de la sincronització a l'aplicació SaveDesktop
+Als ordinadors 1 i 2, obriu el programa SaveDesktop i aneu a l'apartat de sincronització. A l'ordinador 1, feu clic al botó «Configura el fitxer de sincronització», seleccioneu el fitxer de sincronització i la freqüència desitjada. Copieu l'URL de sincronització i, a l'ordinador 2, feu clic al botó «Connexió amb l'altre ordinador» i escriviu l'URL de sincronització que heu copiat de l'ordinador 1.
 
-If you want to sync the DE configuration from computer 2 to computer 1, follow the same procedure.
+Si voleu sincronitzar l'entorn d'escriptori de l'ordinador 2 a l'1, les passes són les mateixes.
 
-**For the changes to take effect, it is necessary to logout from system**
+**És necessari tancar i tornar a obrir la sessió per aplicar els canvis**
 
 ## Periodic synchronization
-You can choose between the following items:
-- Daily
-- Weekly (synchronization takes place every Tuesday)
-- Monthly (synchronization takes place every second day in the month)
-- Manually (it is possible to sync configuration from the menu in the header bar by clicking on the three dots)
-- Never (nothing's happening)
+## Sincronització periòdica
+Podeu triar entre els elements següents:
+- Diàriament
+- Setmanalment (la sincronització es duu a terme cada dimarts)
+- Mensualment (la sincronització es duu a terme el segon dia de cada mes)
+- Manualment (és possible realitzar la sincronització en qualsevol moment des del menú principal en fer clic als tres punts)
+- Mai (no es duu a terme cap canvi)
 
-_If you have any questions, you can use GitHub issues._
+_Si teniu cap dubte, utilitzeu el notificador d'incidències del GitHub._
