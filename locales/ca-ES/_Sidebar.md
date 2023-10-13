@@ -7,7 +7,7 @@
 ***
 
 - [Desament automàtic](https://github.com/vikdevelop/SaveDesktop/wiki/Periodic-saving-ca-ES)
-- [ Desat del programari Flatpak instal·lat](https://github.com/vikdevelop/SaveDesktop/wiki/Save-installed-Flatpak-apps-and-install-it-from-list-ca-ES)
+- [Desa el programari Flatpak per ser instal·lat des d'una llista](https://github.com/vikdevelop/SaveDesktop/wiki/Save-installed-Flatpak-apps-and-install-it-from-list-ca-ES)
 - [Sincronització entre ordinadors de la xarxa](https://github.com/vikdevelop/SaveDesktop/wiki/Synchronization-between-computers-in-the-network-ca-ES)
 
 ***
