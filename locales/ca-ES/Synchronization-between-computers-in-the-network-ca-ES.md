@@ -2,8 +2,9 @@
 ## Com es configura?
 ###  Quins són els requisits?
 **A l'ordinador 1:**
-- Assigneu una IP manual als equips que voleu sincronitzar perquè aquesta no canviï cada vegada que els inicieu. Això és possible mitjançant:</str>
-  <str key="router_settings">**Configuració de l'encaminador:**
+- Assigneu una IP manual als equips que voleu sincronitzar perquè aquesta no canviï cada vegada que els inicieu. Això és possible mitjançant:
+
+  **Configuració de l'encaminador:**
   - [Asus](https://www.asus.com/support/FAQ/1000906/)
   - [Netgear](https://kb.netgear.com/25722/How-do-I-reserve-an-IP-address-on-my-NETGEAR-router)
   - [Tenda](https://www.tendacn.com/faq/3264.html)
