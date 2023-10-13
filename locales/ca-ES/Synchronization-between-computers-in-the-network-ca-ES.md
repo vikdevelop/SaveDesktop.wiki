@@ -26,7 +26,6 @@ Si voleu sincronitzar l'entorn d'escriptori de l'ordinador 2 a l'1, les passes s
 
 **És necessari tancar i tornar a obrir la sessió per aplicar els canvis**
 
-## Periodic synchronization
 ## Sincronització periòdica
 Podeu triar entre els elements següents:
 - Diàriament
