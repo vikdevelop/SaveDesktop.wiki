@@ -1,13 +1,13 @@
 <p align="center">
     <img src=https://github.com/vikdevelop/SaveDesktop/blob/main/flatpak/icons/io.github.vikdevelop.SaveDesktop.svg width="128">
-    <h1>SaveDesktop wiki</h1>
+    <h1>Wiki del SaveDesktop</h1>
 </p>
 
-SaveDesktop is a simple application written in Python using GTK and LibAdwaita libraries. This wiki is used to explain some of the features of the application (e.g. synchronization between computers).
+El SaveDesktop és una aplicació senzilla programada en Python que utilitza les llibreries GTK i LibAdwaita. Aquesta wiki us explica algunes de les característiques del programa (p.ex. la sincronització entre ordinadors).
 
-This wiki can be translated via [Weblate](https://hosted.weblate.org/projects/vikdevelop/savedesktop-github-wiki/). The translation files can be found in [`translations/wiki`](https://github.com/vikdevelop/SaveDesktop/tree/main/translations/wiki).
+Aquesta wiki la podeu traduir mitjançant el [Weblate](https://hosted.weblate.org/projects/vikdevelop/savedesktop-github-wiki/). Els fitxers de traducció es troben a [`translations/wiki`](https://github.com/vikdevelop/SaveDesktop/tree/main/translations/wiki).
 
-For easier navigation, there is a sidebar where you can switch between languages and pages. In addition to the sidebar, you can view the individual pages below:
+Per a una navegació més fàcil, teniu una barra des d'on podeu canviar entre idiomes i pàgines. A més, trobareu els temes següents:
 
 >- [Desament automàtic](https://github.com/vikdevelop/SaveDesktop/wiki/Periodic-saving-ca-ES)
 >- [Desa el programari Flatpak per ser instal·lat des d'una llista](https://github.com/vikdevelop/SaveDesktop/wiki/Save-installed-Flatpak-apps-and-install-it-from-list-ca-ES)
