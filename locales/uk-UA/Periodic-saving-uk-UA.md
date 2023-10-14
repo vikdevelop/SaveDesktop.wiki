@@ -14,7 +14,6 @@
 Типовим каталогом для періодичного збереження є «/home/user/Downloads/SaveDesktop/archives», але ви можете вибрати власний каталог.
 
 ### Формат назви файлу
-Якщо ви хочете дати періодичні імена файлів резервного копіювання, відмінні від `config _ {}`, ви можете встановити формат імені файлу.
-Назва за замовчуванням, як уже згадувалося, - «config_{}». «{}» — змінна в SaveDesktop, яка задає сьогоднішню дату. Якщо його немає і настає день створення резервної копії і існує файл резервної копії з форматом імені файлу, встановленим вашим форматом назви файлу, SaveDesktop перезаписує його з новим файлом резервної копії. В іншому випадку, SaveDesktop створює новий файл резервної копії.
+If you want to give a filename format for periodic saving files other than `Latest_configuration`, it is possible, even with spaces. Since version 2.9.6, variable `{}` doesn't work for setting the today date because now, in every periodic saving, the original backup file is overwritten.
 
 _Якщо у вас виникли запитання, ви можете скористатися проблемами GitHub._

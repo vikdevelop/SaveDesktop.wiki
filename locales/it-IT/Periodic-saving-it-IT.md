@@ -14,7 +14,6 @@ Oltre ai salvataggi manuali, SaveDesktop consente anche di salvare periodicament
 La directory predefinita per il salvataggio periodico è "/home/user/Downloads/SaveDesktop/archives", ma puoi scegliere una directory personalizzata.
 
 ### Formato del nome file
-Se vuoi dare ai file di backup periodici nomi diversi da `config_{}`, puoi impostare il formato del nome file.
-Il nome predefinito, come già accennato, è `config_{}`. `{}` è una variabile in SaveDesktop che imposta la data odierna. Se non è presente e arriva il giorno della creazione del backup ed esiste un file di backup con il formato del nome file impostato dal formato del nome file, SaveDesktop lo sovrascrive con il nuovo file di backup. Altrimenti, SaveDesktop crea un nuovo file di backup.
+If you want to give a filename format for periodic saving files other than `Latest_configuration`, it is possible, even with spaces. Since version 2.9.6, variable `{}` doesn't work for setting the today date because now, in every periodic saving, the original backup file is overwritten.
 
 _Se hai domande, puoi usare GitHub issues._

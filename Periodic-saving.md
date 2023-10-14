@@ -13,7 +13,6 @@ In addition to manual saves, SaveDesktop also allows you to save your desktop co
 Default directory for periodic saving is `/home/user/Downloads/SaveDesktop/archives`, but you can choose custom directory.
 
 ### Filename format
-If you want to give periodic backup files names other than `config_{}`, you can set the filename format.
-The default name, as already mentioned, is `config_{}`. `{}` is a variable in SaveDesktop that sets the today date. If it's not there and the day of backup creation comes and a backup file with the filename format set by your filename format exists, SaveDesktop overwrites it with the new backup file. Otherwise, SaveDesktop creates a new backup file.
+If you want to give a filename format for periodic saving files other than `Latest_configuration`, it is possible, even with spaces. Since version 2.9.6, variable `{}` doesn't work for setting the today date because now, in every periodic saving, the original backup file is overwritten.
 
 _If you have any questions, you can use Github issues._
