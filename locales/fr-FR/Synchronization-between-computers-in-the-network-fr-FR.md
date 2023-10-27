@@ -19,6 +19,9 @@
 - Check if you are connected to the same network as computer 1.
 
 ### Set synchronization in the SaveDesktop app
+<b><img src="https://cdn3.iconfinder.com/data/icons/capsocial-round/500/youtube-1024.png" height="28"><a href="https://www.youtube.com/watch?v=QccFR06oyXk"> Watch video tutorial on YouTube →</a></h1>
+</b>
+
 On computer 1 and 2, open the SaveDesktop application and switch to the Sync page. On computer 1, click on the button "Set up the sync file", select the synchronization file, and select a periodic synchronization interval. Then copy the URL for synchronization, and on computer 2, click on the button "Connect with other computer" and enter the copied URL for synchronization from computer 1.
 
 If you want to sync the DE configuration from computer 2 to computer 1, follow the same procedure.
