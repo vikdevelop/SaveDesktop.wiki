@@ -20,8 +20,7 @@
 - Compruebe si está conectado a la misma red que el ordenador 1.
 
 ### Configuración de la sincronización en la aplicación SaveDesktop
-<b><img src="https://cdn3.iconfinder.com/data/icons/capsocial-round/500/youtube-1024.png" height="28"><a href="https://www.youtube.com/watch?v=QccFR06oyXk"> Watch video tutorial on YouTube →</a></h1>
-</b>
+<a href="https://www.youtube.com/watch?v=QccFR06oyXk"><img src="https://github.com/vikdevelop/SaveDesktop/assets/83600218/a4f8da24-7183-49e1-9a58-82092a42f124" height="32"></a>
 
 En los ordenadores 1 y 2, abra el programa SaveDesktop y vaya al apartado de sincronización. En el equipo 1, haga clic en el botón «Configurar archivo de sincronización», seleccione el archivo de sincronización y la frecuencia deseada. Copie la URL de sincronización y, en el ordenador 2, haga clic en el botón «Conexión con el otro ordenador» y escriba la URL de sincronización que ha copiado del ordenador 1.
 
