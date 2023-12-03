@@ -23,7 +23,7 @@
 ### Встановити синхронізацію в застосунку SaveDesktop
 <a href="https://www.youtube.com/watch?v=QccFR06oyXk"><img src="https://github.com/vikdevelop/SaveDesktop/assets/83600218/a4f8da24-7183-49e1-9a58-82092a42f124" height="32"></a>
 
-На 1 і 2 комп'ютерах відкрийте застосунок SaveDesktop і перейдіть на сторінку «Синхронізувати». На 1 комп'ютері натисніть кнопку «Налаштувати файл синхронізації», виберіть файл синхронізації і виберіть періодичний інтервал синхронізації. Потім скопіюйте URL для синхронізації і на 2 комп'ютері, натисніть на кнопку «З'єднатися з іншим комп'ютером» і введіть скопійований URL для синхронізації з 1 комп'ютера.
+On computer 1 and 2, open the SaveDesktop application and switch to the Sync page. On computer 1, click on the button "Set up the sync file", select the synchronization file (your periodic saving file), and select a periodic synchronization interval. Then copy the URL for synchronization, and on computer 2, click on the button "Connect with other computer" and enter the copied URL for synchronization from computer 1.
 
 Якщо ви хочете синхронізувати конфігурацію DE з 2 комп'ютера на 1 комп'ютер, виконайте ту ж процедуру.
 
