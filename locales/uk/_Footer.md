@@ -1,1 +1,1 @@
-[< Головна](https://github.com/vikdevelop/SaveDesktop/wiki/Home-uk-UA)
+[< Головна](https://github.com/vikdevelop/SaveDesktop/wiki/Home-uk)
