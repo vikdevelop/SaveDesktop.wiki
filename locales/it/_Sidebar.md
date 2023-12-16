@@ -1,4 +1,4 @@
-### Seleccionar un idioma:
+### Seleziona lingua:
 | <a href="https://github.com/vikdevelop/SaveDesktop/wiki"><img src="https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/us.png" title="English"></a> | <a href="https://github.com/vikdevelop/SaveDesktop/wiki/Home-cs-CZ"><img src="https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/cz.png" width="84" title="Čeština"></a> | <a href="https://github.com/vikdevelop/SaveDesktop/wiki/Home-uk-UA"><img src="https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/ua.png" width="84" title="Українська"></a> |
 | ------- | ------- | ------- |
 | <a href="https://github.com/vikdevelop/SaveDesktop/wiki/Home-it-IT"><img src="https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/it.png" width="84" title="Italiano"></a> | <a href="https://github.com/vikdevelop/SaveDesktop/wiki/Home-hu-HU"><img src="https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/hu.png" width="100" title="Magyar"></a> | <a href="https://github.com/vikdevelop/SaveDesktop/wiki/Home-nl-NL"><img src="https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/nl.png" width="82" title="Nederlandsé"></a> 
@@ -6,11 +6,11 @@
 
 ***
 
-- [Guardado automático](https://github.com/vikdevelop/SaveDesktop/wiki/Periodic-saving-es-ES)
-- [Guarde las aplicaciones instaladas de Flatpak e instálelas desde la lista](https://github.com/vikdevelop/SaveDesktop/wiki/Save-installed-Flatpak-apps-and-install-it-from-list-es-ES)
-- [Sincronización entre ordenadores de la red](https://github.com/vikdevelop/SaveDesktop/wiki/Synchronization-between-computers-in-the-network-es-ES)
+- [Salvataggio periodico](https://github.com/vikdevelop/SaveDesktop/wiki/Periodic-saving-it)
+- [Salva le app Flatpak installate e installale dall'elenco](https://github.com/vikdevelop/SaveDesktop/wiki/Save-installed-Flatpak-apps-and-install-it-from-list-it)
+- [Sincronizzazione tra computer in rete](https://github.com/vikdevelop/SaveDesktop/wiki/Synchronization-between-computers-in-the-network-it)
 
 ***
 
-🌎 [**`Localizar la wiki de SaveDesktop (a través de Weblate)`**](https://hosted.weblate.org/projects/vikdevelop/savedesktop-github-wiki/)
+🌎 [**`Localizza la wiki di SaveDesktop (tramite Weblate)`**](https://hosted.weblate.org/projects/vikdevelop/savedesktop-github-wiki/)
 

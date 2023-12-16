@@ -9,6 +9,6 @@ This wiki can be translated via [Weblate](https://hosted.weblate.org/projects/vi
 
 For easier navigation, there is a sidebar where you can switch between languages and pages. In addition to the sidebar, you can view the individual pages below:
 
->- [Sauvegardes régulière](https://github.com/vikdevelop/SaveDesktop/wiki/Periodic-saving-fr-FR)
->- [Save installed Flatpak apps and install it from list](https://github.com/vikdevelop/SaveDesktop/wiki/Save-installed-Flatpak-apps-and-install-it-from-list-fr-FR)
->- [Synchronization between computers in the network](https://github.com/vikdevelop/SaveDesktop/wiki/Synchronization-between-computers-in-the-network-fr-FR)
+>- [Sauvegardes régulière](https://github.com/vikdevelop/SaveDesktop/wiki/Periodic-saving-fr)
+>- [Save installed Flatpak apps and install it from list](https://github.com/vikdevelop/SaveDesktop/wiki/Save-installed-Flatpak-apps-and-install-it-from-list-fr)
+>- [Synchronization between computers in the network](https://github.com/vikdevelop/SaveDesktop/wiki/Synchronization-between-computers-in-the-network-fr)
