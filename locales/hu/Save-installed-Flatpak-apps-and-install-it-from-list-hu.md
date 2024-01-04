@@ -2,7 +2,7 @@
 A 2.5-ös verzió óta a SaveDesktop lehetővé teszi a telepített Flatpak alkalmazások mentését és a listából történő telepítését. Hogyan is működik?
 
 ### A telepített Flatpak alkalmazások mentése
-A telepített Flatpak alkalmazások listája csak a `/var/lib/flatpak/app` rendszerkönyvtárba menthető, a `~/.local/share/flatpak/app` főkönyvtárba nem. A mentett konfigurációs archívumban a telepített Flatpak alkalmazások listája `installed_flatpaks.sh` címkével van ellátva.
+It is only possible to save a list of Flatpak applications installed in the system directory `/var/lib/flatpak/app`, and the home directory `~/.local/share/flatpak/app`. In the saved configuration archive, the list of installed Flatpak applications is labeled as `installed_flatpaks.sh` (for system directory) and `installed_user_flatpaks.sh` (for home folder).
 
 ### Flatpak alkalmazások telepítése a listából
 A mentett konfigurációs fájl importálása és újbóli bejelentkezés után **a Flatpak alkalmazások telepítése megkezdődik a háttérben.**

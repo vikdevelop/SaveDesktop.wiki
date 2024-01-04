@@ -2,7 +2,7 @@
 Od verze 2.5 umožňuje SaveDesktop ukládat nainstalované aplikace Flatpak a instalovat je ze seznamu. Jak to tedy funguje?
 
 ### Ukládání nainstalovaných aplikací Flatpak
-Je možné ukládat do seznamu pouze aplikace nainstaloané v systémovém adresáři `/var/lib/flatpak/app`, nikoli v domovském adresáři `~/.local/share/flatpak/app`). V uloženém konfiguračním archivu je seznam nainstalovaných aplikací Flatpak označen jako `installed_flatpaks.sh`.
+It is only possible to save a list of Flatpak applications installed in the system directory `/var/lib/flatpak/app`, and the home directory `~/.local/share/flatpak/app`. In the saved configuration archive, the list of installed Flatpak applications is labeled as `installed_flatpaks.sh` (for system directory) and `installed_user_flatpaks.sh` (for home folder).
 
 ### Instalace aplikací Flatpak ze seznamu
 Po importu uloženého konfiguračního souboru a opětovném přihlášení se **na pozadí začnou instalovat aplikace Flatpak.**
