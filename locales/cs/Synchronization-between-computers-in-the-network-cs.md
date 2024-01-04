@@ -14,8 +14,6 @@
   
   **Balíčku `system-config-printer`:**
   - pokud nechcete nastavovat IP adresu ručně z rozhraní routeru, máte tiskárnu a nainstalovaný balíček `system-config-printer`, zkontrolujte zda jste zaškrtli položku "Sdílené" kliknutím na kartu "Tiskárna" v záhlaví. Pokud ne, zaškrtněte ji a restartujte systém. [Zde](https://github-production-user-asset-6210df.s3.amazonaws.com/83600218/272054218-ff17c19b-98f5-41fe-8f34-40de275f0da4.png) je snímek obrazovky, jak to má vypadat.
-- pokud chcete vybrat synchronizační soubor z jiné než domovské složky, musíte pro správnou funkčnost povolit přístup k souboru v aplikaci Flatseal (souvisí s verzí Flatpak (Sandbox))
-- zkontrolujte, zda je složka pro pravidelné ukládání stejná jako složka pro synchronizační soubor
 
 **Na počítači 2:**
 - Zkontrolujte, zda jste připojeni ke stejné síti jako počítač 1.

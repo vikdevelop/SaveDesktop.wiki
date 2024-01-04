@@ -12,8 +12,6 @@
 
   **`system-config-printer` package:**
   - if you don't want to set the IP address manually from the router interface, and if you have a printer and have installed `system-config-printer` package, check if you ticked the option "Shared" by clicking the Printer tab on the header bar. If not, please tick it and reboot the system. [Here](https://github-production-user-asset-6210df.s3.amazonaws.com/83600218/272054218-ff17c19b-98f5-41fe-8f34-40de275f0da4.png) is a screenshot, what it's supposed to look like.
-- if you want to select a synchronization file from another folder than your home folder, you need to allow access to the file in the Flatseal app for proper functionality (related to the Flatpak (Sandbox) version)
-- check if the folder for periodic saving is the same as the folder for the synchronization file
 
 **On computer 2:**
 - Check if you are connected to the same network as computer 1.

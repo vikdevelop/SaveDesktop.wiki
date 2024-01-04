@@ -13,8 +13,6 @@
 
   **Paquete `system-config-printer`:**
   - Si no desea asignar una IP manual al router y tiene una impresora instalada en su sistema, además del paquete `system-config-printer`, verifique que la opción "Compartida" está activada en el panel principal de la impresora. De lo contrario, active esta opción y reinicie el sistema. [Aquí](https://raw.githubusercontent.com/BennyBeat/SaveDesktop/1602010b7ef88f3fb0eb1010af33571f0c548eb3/translations/wiki/es-Printer.png) tiene una captura de pantalla con la configuración idónea.
-- Si desea seleccionar otro archivo de sincronización diferente al de su carpeta de usuario, habilite los permisos en SaveDesktop mediante la aplicación Flatseal (relativo a las restricciones en la versión Flatpak)
-- Verifique si la carpeta de las copias automáticas es la misma que la utilizada para el archivo de sincronización
 
 **En el ordenador 2:**
 - Compruebe si está conectado a la misma red que el ordenador 1.

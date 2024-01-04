@@ -13,8 +13,6 @@
 
   **`system-config-printer` package:**
   - Si no voleu assignar una IP manual a l'encaminador i teniu una impressora instal·lada al vostre sistema, a més del paquet `system-config-printer`, verifiqueu que l'opció «Compartida» està activada al panell principal de la impressora. En cas contrari, activeu aquesta opció i reinicieu el sistema. [Aquí](https://raw.githubusercontent.com/BennyBeat/SaveDesktop/1602010b7ef88f3fb0eb1010af33571f0c548eb3/translations/wiki/ca-Printer.png) teniu una captura de pantalla amb la configuració idònia.
-- Si voleu seleccionar altre fitxer de sincronització diferent del de la vostra carpeta d'usuari, habiliteu els permisos al SaveDesktop mitjançant l'aplicació Flatseal (relatiu a les restriccions en la versió Flatpak)
-- Verifiqueu si la carpeta de còpies automàtiques és la mateixa que la utilitzada per al fitxer de sincronització
 
 **A l'ordinador 2:**
 - Verifiqueu que està connectat a la mateixa xarxa que l'ordinador 1.
