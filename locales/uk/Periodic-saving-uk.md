@@ -11,9 +11,9 @@
   - Нічого не відбувається
 
 ### Де зберігаються файли періодичного збереження?
-Типовим каталогом для періодичного збереження є «/home/user/Downloads/SaveDesktop/archives», але ви можете вибрати власний каталог.
+Стандартна тека для періодичного збереження є `/home/user/Downloads/SaveDesktop/archives`, але ви можете вибрати власну теку.
 
 ### Формат назви файлу
-If you want to give a filename format for periodic saving files other than `Latest_configuration`, it is possible, even with spaces. Since version 2.9.6, variable `{}` doesn't work for setting the today date because now, in every periodic saving, the original backup file is overwritten.
+Якщо ви хочете надати формат імені файлу для періодичного збереження файлів, відмінний від `Latest_configuration`, це можливо, навіть з пробілами. Починаючи з версії 2.9.6, змінна `{}` не працює для встановлення поточної дати, оскільки тепер під час кожного періодичного збереження вихідний файл резервної копії перезаписується.
 
-_Якщо у вас виникли запитання, ви можете скористатися проблемами GitHub._
+_Якщо у вас є якісь запитання, відкрийте новий `Issues` у GitHub репозиторії._

@@ -1,10 +1,10 @@
-# Зберегти встановлені застосунки Flatpak і встановити його зі списку
-Починаючи з версії 2.5, SaveDesktop дозволяє зберігати встановлені застосунки Flatpak і встановлювати їх зі списку. Як це працює?
+# Зберегти встановлені додатки Flatpak і встановити його зі списку
+Починаючи з версії 2.5, SaveDesktop дозволяє зберігати встановлені додатки Flatpak і встановлювати їх зі списку. То, як це працює?
 
-### Збереження встановлених застосунків Flatpak
-It is possible to save a list of Flatpak applications installed in the system directory `/var/lib/flatpak/app`, and the home directory `~/.local/share/flatpak/app`. In the saved configuration archive, the list of installed Flatpak applications is labeled as `installed_flatpaks.sh` (for system directory) and `installed_user_flatpaks.sh` (for home folder).
+### Збереження встановлених додатків Flatpak
+Є можливим зберегти список встановлених Flatpak додатків, встановлених у системній теці `/var/lib/flatpak/app`, а не у домашній теці `~/.local/share/flatpak/app`. Список встановлених Flatpak додатків в архіві конфігурації буде названо `installed_flatpaks.sh` для системної теки та `installed_user_flatpaks.sh` для домашньої теки.
 
-### Встановлення застосунків Flatpak зі списку
-Після імпорту збереженого файлу конфігурації та входу назад, **застосунки Flatpak почнуть встановлювати у фоновому режимі.**
+### Встановлення Flatpak додатків зі списку
+Після імпорту збереженого файлу конфігурації та входу назад в систему, **додатки Flatpak почнуть встановлюватися у фоновому режимі.**
 
-_Якщо у вас виникли запитання, ви можете скористатися проблемами GitHub._
+_Якщо у вас є якісь запитання, відкрийте новий `Issues` у GitHub репозиторії._

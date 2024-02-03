@@ -7,9 +7,9 @@
 ***
 
 - [Періодичне збереження](https://github.com/vikdevelop/SaveDesktop/wiki/Periodic-saving-uk)
-- [Зберегти встановлені застосунки Flatpak і встановити його зі списку](https://github.com/vikdevelop/SaveDesktop/wiki/Save-installed-Flatpak-apps-and-install-it-from-list-uk)
+- [Зберегти встановлені додатки Flatpak і встановити його зі списку](https://github.com/vikdevelop/SaveDesktop/wiki/Save-installed-Flatpak-apps-and-install-it-from-list-uk)
 - [Синхронізація між комп'ютерами в мережі](https://github.com/vikdevelop/SaveDesktop/wiki/Synchronization-between-computers-in-the-network-uk)
 
 ***
 
-🌎 [**`Локалізувати SaveDesktop wiki (через Weblate)`**](https://hosted.weblate.org/projects/vikdevelop/savedesktop-github-wiki/)
+🌎 [**`Перекласти вікі SaveDesktop`**](https://hosted.weblate.org/projects/vikdevelop/savedesktop-github-wiki/)

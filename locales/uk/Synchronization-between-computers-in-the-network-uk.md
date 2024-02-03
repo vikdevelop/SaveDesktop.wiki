@@ -1,8 +1,8 @@
 # Синхронізація між комп'ютерами в мережі
 ## Як його налаштувати?
 ### Що вам потрібно?
-**On computer 1:**
-- вручну призначені IP-адреси ваших пристроїв, які ви хочете синхронізувати, щоб IP-адреса не змінювалася при кожному включенні комп'ютера. It is possible to set it via:
+**На комп'ютері 1:**
+- вручну призначте IP-адреси ваших пристроїв, які ви хочете синхронізувати, щоб IP-адреса не змінювалася при кожному включенні комп'ютера. Це можливо налаштувати через:
 
   **Router settings:**
   - [для роутерів Asus](https://www.asus.com/support/FAQ/1000906/)
@@ -14,15 +14,15 @@
   **`system-config-printer` package:** <img src="https://github.com/vikdevelop/SaveDesktop/assets/83600218/ff4e742d-07e2-453f-8ace-b51b4f52d1dd" width="85">
   - if you don't want to set the IP address manually from the router interface, and if you have a printer and installed `system-config-printer` package, check if you ticked the option "Shared" by clicking Printer tab on the header bar. If not, please tick it and reboot the system. [Here](https://github-production-user-asset-6210df.s3.amazonaws.com/83600218/272054218-ff17c19b-98f5-41fe-8f34-40de275f0da4.png) is a screenshot, what it's supposed to look like.
 
-**On computer 2:**
-- Check if you are connected to the same network as computer 1.
+**На комп'ютері 2:**
+- Перевірте, чи під'єднані ви тієї мережі, що і комп'ютер 1.
 
-### Встановити синхронізацію в застосунку SaveDesktop
+### Встановити синхронізацію в додатку SaveDesktop
 <a href="https://www.youtube.com/watch?v=QccFR06oyXk"><img src="https://github.com/vikdevelop/SaveDesktop/assets/83600218/a4f8da24-7183-49e1-9a58-82092a42f124" height="32"></a>
 
-On computer 1 and 2, open the SaveDesktop application and switch to the Sync page. On computer 1, click on the button "Set up the sync file", select the synchronization file (your periodic saving file), and select a periodic synchronization interval. Then copy the URL for synchronization, and on computer 2, click on the button "Connect with other computer" and enter the copied URL for synchronization from computer 1.
+На комп'ютерах 1 і 2 відкрийте додаток SaveDesktop і перейдіть на сторінку «Синхронізувати». На комп'ютері 1 натисніть кнопку «Налаштувати файл синхронізації», виберіть файл синхронізації і виберіть періодичний інтервал синхронізації. Потім скопіюйте URL для синхронізації і на комп'ютері 1, натисніть на кнопку «З'єднатися з іншим комп'ютером» і введіть скопійований URL для синхронізації з комп'ютера 1.
 
-Якщо ви хочете синхронізувати конфігурацію DE з 2 комп'ютера на 1 комп'ютер, виконайте ту ж процедуру.
+Якщо ви хочете синхронізувати конфігурацію середовища стільниці з комп'ютера 2 з комп'ютером 1, виконайте ту ж процедуру.
 
 **Щоб зміни набули чинності, необхідно вийти з системи**
 
@@ -32,6 +32,6 @@ On computer 1 and 2, open the SaveDesktop application and switch to the Sync pag
 - Щотижня (синхронізація відбувається щовівторка)
 - Щомісяця (синхронізація відбувається кожен другий день місяця)
 - Вручну (можна синхронізувати конфігурацію з меню в рядку заголовка, натиснувши на три точки)
-- Never (nothing's happening)
+- Ніколи (нічого не буде відбуватися)
 
-_Якщо у вас виникли запитання, ви можете скористатися проблемами GitHub._
+_Якщо у вас є якісь запитання, відкрийте новий `Issues` у GitHub репозиторії._
