@@ -7,9 +7,9 @@
 
 ***
 
-- [Periodic saving](https://github.com/vikdevelop/SaveDesktop/wiki/Periodic-saving)
-- [Save installed Flatpak apps and install it from list](https://github.com/vikdevelop/SaveDesktop/wiki/Save-installed-Flatpak-apps-and-install-it-from-list)
-- [Synchronization between computers in the network](https://github.com/vikdevelop/SaveDesktop/wiki/Synchronization-between-computers-in-the-network)
+- [Periyodik kaydetme](https://github.com/vikdevelop/SaveDesktop/wiki/Periodic-saving-tr)
+- [Save installed Flatpak apps and install it from list](https://github.com/vikdevelop/SaveDesktop/wiki/Save-installed-Flatpak-apps-and-install-it-from-list-tr)
+- [Synchronization between computers in the network](https://github.com/vikdevelop/SaveDesktop/wiki/Synchronization-between-computers-in-the-network-tr)
 
 ***
 
