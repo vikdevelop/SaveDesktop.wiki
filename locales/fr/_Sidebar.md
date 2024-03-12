@@ -3,6 +3,7 @@
 | ------- | ------- | ------- |
 | <a href="https://github.com/vikdevelop/SaveDesktop/wiki/Home-it"><img src="https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/it.png" width="84" title="Italiano"></a> | <a href="https://github.com/vikdevelop/SaveDesktop/wiki/Home-hu"><img src="https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/hu.png" width="100" title="Magyar"></a> | <a href="https://github.com/vikdevelop/SaveDesktop/wiki/Home-nl"><img src="https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/nl.png" width="82" title="Nederlandsé"></a> 
 | <a href="https://github.com/vikdevelop/SaveDesktop/wiki/Home-fr"><img src="https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/fr.png" width="82" title="Français"></a> | <a href="https://github.com/vikdevelop/SaveDesktop/wiki/Home-ca"><img src="https://wallpapercave.com/dwp2x/wp2240009.png" width="96" title="Català"></a> | <a href="https://github.com/vikdevelop/SaveDesktop/wiki/Home-es"><img src="https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/es.png" width="82" title="Español"></a>
+| <a href="https://github.com/vikdevelop/SaveDesktop/wiki/Home-tr"><img src="https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/tr.png" width="82" title="Türkçe"></a>
 ***
 
 - [Sauvegardes régulière](https://github.com/vikdevelop/SaveDesktop/wiki/Periodic-saving-fr)
