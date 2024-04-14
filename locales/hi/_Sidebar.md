@@ -10,7 +10,7 @@
 - [आवधिक सहेजना](https://github.com/vikdevelop/SaveDesktop/wiki/Periodic-saving-hi)
 - [स्थापित किए गए Flatpak ऐप्स को सहेजें और उन्हें सूची से स्थापना करें](https://github.com/vikdevelop/SaveDesktop/wiki/Save-installed-Flatpak-apps-and-install-it-from-list-hi)
 - [नेटवर्क में कंप्यूटरों के बीच समन्वयन](https://github.com/vikdevelop/SaveDesktop/wiki/Synchronization-between-computers-in-the-network-hi)
-- [CLI इंटरफ़ेस में विन्यास आयात कर रहे हैं<](https://github.com/vikdevelop/SaveDesktop/wiki/Importing-configuration-in-the-CLI-interface-hi)
+- [CLI इंटरफ़ेस में विन्यास आयात कर रहे हैं](https://github.com/vikdevelop/SaveDesktop/wiki/Importing-configuration-in-the-CLI-interface-hi)
 ***
 
 🌎 [**`SaveDesktop विकी को स्थानीयकृत करें (वेबलेट के माध्यम से)`**](https://hosted.weblate.org/projects/vikdevelop/savedesktop-github-wiki/)
