@@ -13,14 +13,14 @@ Puoi aprirlo dal menu delle applicazioni o utilizzando la scorciatoia da tastier
 Immettere il seguente comando nel terminale:
 - se hai SaveDesktop installato come pacchetto Flatpak, utilizza quanto segue:
 
-      ```
-      flatpak run io.github.vikdevelop.SaveDesktop --import-config /path/to/filename.sd.tar.gz
-      ```
+   ```
+   flatpak run io.github.vikdevelop.SaveDesktop --import-config /path/to/filename.sd.tar.gz
+   ```
 
 - se hai SaveDesktop installato come Snap o pacchetto nativo, utilizza:
-      ```
-      savedesktop --import-config /percorso/del/nomefile.sd.tar.gz
-      ```
+   ```
+   savedesktop --import-config /percorso/del/nomefile.sd.tar.gz
+   ```
       
 **Nota**:
 - invece di `/path/to/filename.sd.tar.gz`, inserisci il percorso dell'archivio di configurazione che desideri importare, ad esempio: `/home/user/Downloads/myconfig.sd.tar.gz`
