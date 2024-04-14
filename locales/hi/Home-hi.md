@@ -12,3 +12,4 @@ SaveDesktop GTK और LibAdwaita लाइब्रेरी का उपय�
 >- [आवधिक सहेजना](https://github.com/vikdevelop/SaveDesktop/wiki/Periodic-saving-hi)
 >- [स्थापित किए गए Flatpak ऐप्स को सहेजें और उन्हें सूची से स्थापना करें](https://github.com/vikdevelop/SaveDesktop/wiki/Save-installed-Flatpak-apps-and-install-it-from-list-hi)
 >- [नेटवर्क में कंप्यूटरों के बीच समन्वयन](https://github.com/vikdevelop/SaveDesktop/wiki/Synchronization-between-computers-in-the-network-hi)
+>- [Importing configuration in the CLI interface](https://github.com/vikdevelop/SaveDesktop/wiki/Importing-configuration-in-the-CLI-interface-hi)
