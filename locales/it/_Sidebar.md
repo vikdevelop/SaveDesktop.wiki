@@ -10,7 +10,7 @@
 - [Salvataggio periodico](https://github.com/vikdevelop/SaveDesktop/wiki/Periodic-saving-it)
 - [Salva le app Flatpak installate e installale dall'elenco](https://github.com/vikdevelop/SaveDesktop/wiki/Save-installed-Flatpak-apps-and-install-it-from-list-it)
 - [Sincronizzazione tra computer in rete](https://github.com/vikdevelop/SaveDesktop/wiki/Synchronization-between-computers-in-the-network-it)
-- [Importing configuration in the CLI interface](https://github.com/vikdevelop/SaveDesktop/wiki/Importing-configuration-in-the-CLI-interface-it)
+- [Importazione della configurazione nell'interfaccia CLI](https://github.com/vikdevelop/SaveDesktop/wiki/Importing-configuration-in-the-CLI-interface-it)
 
 ***
 
