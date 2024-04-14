@@ -12,3 +12,4 @@ For easier navigation, there is a sidebar where you can switch between languages
 >- [Periodiek opslaan](https://github.com/vikdevelop/SaveDesktop/wiki/Periodic-saving-nl)
 >- [Save installed Flatpak apps and install it from list](https://github.com/vikdevelop/SaveDesktop/wiki/Save-installed-Flatpak-apps-and-install-it-from-list-nl)
 >- [Synchronization between computers in the network](https://github.com/vikdevelop/SaveDesktop/wiki/Synchronization-between-computers-in-the-network-nl)
+>- [Importing configuration in the CLI interface](https://github.com/vikdevelop/SaveDesktop/wiki/Importing-configuration-in-the-CLI-interface-nl)

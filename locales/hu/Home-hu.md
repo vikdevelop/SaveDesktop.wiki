@@ -12,3 +12,4 @@ A könnyebb navigáció érdekében az oldalsávon válthatunk a nyelvek és az 
 >- [Időszakos mentés](https://github.com/vikdevelop/SaveDesktop/wiki/Periodic-saving-hu)
 >- [Telepített Flatpak alkalmazások mentése és listából telepítése](https://github.com/vikdevelop/SaveDesktop/wiki/Save-installed-Flatpak-apps-and-install-it-from-list-hu)
 >- [Azonos hálózaton lévő számítógépek szinkronizálása](https://github.com/vikdevelop/SaveDesktop/wiki/Synchronization-between-computers-in-the-network-hu)
+- [Importing configuration in the CLI interface](https://github.com/vikdevelop/SaveDesktop/wiki/Importing-configuration-in-the-CLI-interface-hu)

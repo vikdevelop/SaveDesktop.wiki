@@ -12,3 +12,4 @@ Para facilitar la navegación, hay una barra lateral en la que puedes cambiar en
 >- [Guardado automático](https://github.com/vikdevelop/SaveDesktop/wiki/Periodic-saving-es)
 >- [Guarde las aplicaciones instaladas de Flatpak e instálelas desde la lista](https://github.com/vikdevelop/SaveDesktop/wiki/Save-installed-Flatpak-apps-and-install-it-from-list-es)
 >- [Sincronización entre ordenadores de la red](https://github.com/vikdevelop/SaveDesktop/wiki/Synchronization-between-computers-in-the-network-es)
+>- [Importing configuration in the CLI interface](https://github.com/vikdevelop/SaveDesktop/wiki/Importing-configuration-in-the-CLI-interface-es)

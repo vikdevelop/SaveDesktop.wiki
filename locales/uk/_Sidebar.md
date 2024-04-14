@@ -10,6 +10,7 @@
 - [Періодичне збереження](https://github.com/vikdevelop/SaveDesktop/wiki/Periodic-saving-uk)
 - [Зберегти встановлені додатки Flatpak і встановити його зі списку](https://github.com/vikdevelop/SaveDesktop/wiki/Save-installed-Flatpak-apps-and-install-it-from-list-uk)
 - [Синхронізація між комп'ютерами в мережі](https://github.com/vikdevelop/SaveDesktop/wiki/Synchronization-between-computers-in-the-network-uk)
+- [Importing configuration in the CLI interface](https://github.com/vikdevelop/SaveDesktop/wiki/Importing-configuration-in-the-CLI-interface-uk)
 
 ***
 

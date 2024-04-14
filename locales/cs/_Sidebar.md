@@ -10,6 +10,7 @@
 - [Pravidelné ukládání](https://github.com/vikdevelop/SaveDesktop/wiki/Periodic-saving-cs)
 - [Uložit nainstalované aplikace Flatpak a nainstalovat je ze seznamu](https://github.com/vikdevelop/SaveDesktop/wiki/Save-installed-Flatpak-apps-and-install-it-from-list-cs)
 - [Synchronizace mezi počítači v síti](https://github.com/vikdevelop/SaveDesktop/wiki/Synchronization-between-computers-in-the-network-cs)
+- [Import konfigurace v rozhraní CLI](https://github.com/vikdevelop/SaveDesktop/wiki/Importing-configuration-in-the-CLI-interface-cs)
 
 ***
 
