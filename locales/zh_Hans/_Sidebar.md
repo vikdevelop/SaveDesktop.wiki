@@ -7,10 +7,10 @@
 
 ***
 
-- [定期保存](https://github.com/vikdevelop/SaveDesktop/wiki/Periodic-saving-zh)
-- [保存已安装的Flatpak应用并通过列表进行安装](https://github.com/vikdevelop/SaveDesktop/wiki/Save-installed-Flatpak-apps-and-install-it-from-list-zh)
-- [通过网络在不同计算机中同步](https://github.com/vikdevelop/SaveDesktop/wiki/Synchronization-between-computers-in-the-network-zh)
-- [Importing configuration in the CLI interface](https://github.com/vikdevelop/SaveDesktop/wiki/Importing-configuration-in-the-CLI-interface-zh)
+- [定期保存](https://github.com/vikdevelop/SaveDesktop/wiki/Periodic-saving-zh_Hans)
+- [保存已安装的Flatpak应用并通过列表进行安装](https://github.com/vikdevelop/SaveDesktop/wiki/Save-installed-Flatpak-apps-and-install-it-from-list-zh_Hans)
+- [通过网络在不同计算机中同步](https://github.com/vikdevelop/SaveDesktop/wiki/Synchronization-between-computers-in-the-network-zh_Hans)
+- [Importing configuration in the CLI interface](https://github.com/vikdevelop/SaveDesktop/wiki/Importing-configuration-in-the-CLI-interface-zh_Hans)
 
 ***
 
