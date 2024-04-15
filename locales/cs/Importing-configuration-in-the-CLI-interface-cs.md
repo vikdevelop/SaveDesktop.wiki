@@ -19,7 +19,7 @@ Do terminálu zadejte následující příkaz:
 
 - pokud máte SaveDesktop nainstalovaný jako Snap nebo nativní balíček, použijte: 
   ```
-  saveesktop --import-config /path/to/jméno souboru.sd.tar.gz
+  saveesktop --import-config /path/to/filename.sd.tar.gz
   ```
 
 **Poznámka**:
