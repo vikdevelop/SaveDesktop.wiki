@@ -1,4 +1,4 @@
-### Select language:
+### 选择语种:
 | <a href="https://github.com/vikdevelop/SaveDesktop/wiki"><img src="https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/us.png" title="English"></a> | <a href="https://github.com/vikdevelop/SaveDesktop/wiki/Home-cs"><img src="https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/cz.png" width="84" title="Čeština"></a> | <a href="https://github.com/vikdevelop/SaveDesktop/wiki/Home-uk"><img src="https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/ua.png" width="84" title="Українська"></a> |
 | ------- | ------- | ------- |
 | <a href="https://github.com/vikdevelop/SaveDesktop/wiki/Home-it"><img src="https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/it.png" width="84" title="Italiano"></a> | <a href="https://github.com/vikdevelop/SaveDesktop/wiki/Home-hu"><img src="https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/hu.png" width="100" title="Magyar"></a> | <a href="https://github.com/vikdevelop/SaveDesktop/wiki/Home-nl"><img src="https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/nl.png" width="82" title="Nederlandsé"></a> 
@@ -10,9 +10,9 @@
 - [定期保存](https://github.com/vikdevelop/SaveDesktop/wiki/Periodic-saving-zh_Hans)
 - [保存已安装的Flatpak应用并通过列表进行安装](https://github.com/vikdevelop/SaveDesktop/wiki/Save-installed-Flatpak-apps-and-install-it-from-list-zh_Hans)
 - [通过网络在不同计算机中同步](https://github.com/vikdevelop/SaveDesktop/wiki/Synchronization-between-computers-in-the-network-zh_Hans)
-- [Importing configuration in the CLI interface](https://github.com/vikdevelop/SaveDesktop/wiki/Importing-configuration-in-the-CLI-interface-zh_Hans)
+- [在命令行界面导入配置](https://github.com/vikdevelop/SaveDesktop/wiki/Importing-configuration-in-the-CLI-interface-zh_Hans)
 
 ***
 
-🌎 [**`Localize SaveDesktop wiki (via Weblate)`**](https://hosted.weblate.org/projects/vikdevelop/savedesktop-github-wiki/)
+🌎 [**`本地化SaveDesktop wiki (通过Weblate)`**](https://hosted.weblate.org/projects/vikdevelop/savedesktop-github-wiki/)
 

@@ -1,27 +1,28 @@
-**This feature is available from version: `3.2.2`**
+# 在命令行界面导入配置
+**自`3.2.2`版本起，该功能已实现。**
 
-In addition to importing configuration in the GUI, SaveDesktop also allows you to import configuration in the command line interface (CLI), which you can use in case your desktop environment breaks.
+除了通过图形界面导入配置，SaveDesktop也允许您通过命令行界面（CLI）导入配置，当您的桌面环境受损时，这也许会很有用。
 
-### So how to proceed?
-**1. Open a terminal**
+### 那么该如何实现呢?
+**1. 打开一个终端**
 
-You can open it from the applications menu, or by using the Ctrl+Alt+T keyboard shortcut.
+您可通过应用菜单，或者通过快捷键比如Ctrl+Alt+T来打开。
 
-**2. Type the command to import the configuration**
+**2. 输入命令以导入配置**
 
-Enter the following command in the terminal:
-- if you have SaveDesktop installed as a Flatpak package, use the following:
+在终端里输入以下命令:
+- 如果您通过Flatpak安装了SaveDesktop，则输入：
 
      ```
      flatpak run io.github.vikdevelop.SaveDesktop --import-config /path/to/filename.sd.tar.gz
      ```
 
-- if you have SaveDesktop installed as a Snap or native package, use: 
+- 如果您通过Snap或本地包安装，则输入：
      ```
      savedesktop --import-config /path/to/filename.sd.tar.gz
      ```
 
-**Note**:
-- instead of `/path/to/filename.sd.tar.gz`, enter the path to the configuration archive you want to import, for example: `/home/user/Downloads/myconfig.sd.tar.gz`
+**请注意**:
+- 应当输入您想导入的配置文件的实际路径以取代`/path/to/filename.sd.tar.gz`，比如：`/home/user/Downloads/myconfig.sd.tar.gz`
 
-_If you have any questions, you can use Github issues._
+_如果您遇到任何问题，可使用GitHub提交issues。_

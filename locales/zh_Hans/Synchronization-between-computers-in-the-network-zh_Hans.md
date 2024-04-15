@@ -35,6 +35,6 @@
 - 手动（可手动点击标题栏的三点按钮进行手动同步）
 - 从不（无事发生）
 
-_If you have any questions, you can use GitHub issues._
+_如果您遇到任何问题，可使用GitHub提交issues。_
 
 

@@ -7,4 +7,4 @@
 ### 从列表安装Flatpak应用
 当完成导入并重新登录后，**Flatpak应用将在后台自动安装。**
 
-_If you have any questions, you can use Github issues._
+_如果您遇到任何问题，可使用GitHub提交issues。_
