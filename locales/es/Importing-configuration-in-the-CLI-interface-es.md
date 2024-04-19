@@ -1,5 +1,5 @@
 # Importar la configuración en la interfaz CLI
-*Esta función está disponible a partir de la versión: `3.2.2`**
+*Esta función está disponible a partir de la versión: `3.2.2`*
 
 Además de importar la configuración en la GUI, SaveDesktop también le permite importar la configuración en la interfaz de línea de comandos (CLI), que puede utilizar en caso de que su entorno de escritorio se rompa.
 
