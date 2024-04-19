@@ -4,6 +4,7 @@
 Además de importar la configuración en la GUI, SaveDesktop también le permite importar la configuración en la interfaz de línea de comandos (CLI), que puede utilizar en caso de que su entorno de escritorio se rompa.
 
 Entonces, ¿cómo proceder?
+
 **1. Abrir un terminal**
 
 Puede abrirlo desde el menú de aplicaciones, o usando el atajo de teclado Ctrl+Alt+T.
