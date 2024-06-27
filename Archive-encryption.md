@@ -1,4 +1,4 @@
-**This feature is available from version: 3.3**
+**This feature is available from version: _3.3_**
 
 If you want to encrypt the configuration archive, whether for data protection reasons or something else, you can use the archive encryption feature in the SaveDesktop app. So, how does it work, and how to set it up?
 
