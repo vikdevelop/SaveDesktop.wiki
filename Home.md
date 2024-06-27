@@ -13,3 +13,4 @@ For easier navigation, there is a sidebar where you can switch between languages
 >- [Save installed Flatpak apps and install them from list](https://github.com/vikdevelop/SaveDesktop/wiki/Save-installed-Flatpak-apps-and-install-it-from-list)
 >- [Synchronization between computers in the network](https://github.com/vikdevelop/SaveDesktop/wiki/Synchronization-between-computers-in-the-network)
 >- [Importing configuration in the CLI interface](https://github.com/vikdevelop/SaveDesktop/wiki/Importing-configuration-in-the-CLI-interface)
+>- [Archive encryption](https://github.com/vikdevelop/SaveDesktop/wiki/Archive-encryption)
