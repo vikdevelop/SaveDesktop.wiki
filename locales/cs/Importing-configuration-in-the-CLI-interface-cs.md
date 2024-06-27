@@ -1,33 +1,32 @@
-# Import konfigurace v rozhraní CLI
+# Ukládání a import konfigurace v rozhraní CLI
 ## Saving configuration
 
 **This feature is available from version: `3.3`**
 
 If you prefer command-line interface (CLI) before graphical user interface (GUI), SaveDesktop in addition to saving configuration in the GUI, allows you save configuration in the CLI.
 
-### So how to proceed?
+## Jak tedy postupovat?
+**1. Otevřete terminál**
 
-**1. Open a terminal**
+Můžete jej otevřít z nabídky aplikací nebo pomocí klávesové zkratky Ctrl+Alt+T.
 
-You can open it from the applications menu, or by using the Ctrl+Alt+T keyboard shortcut.
+**2. Zadejte příkaz pro import konfigurace**
 
-**2. Type the command to import the configuration**
+Do terminálu zadejte následující příkaz:
+- Pokud máte SaveDesktop nainstalovaný jako balíček Flatpak, použijte následující příkaz:
 
-Enter the following command in the terminal:
-- if you have SaveDesktop installed as a Flatpak package, use the following:
+ ```
+ flatpak run io.github.vikdevelop.SaveDesktop --save-now
+ ```
 
-     ```
-     flatpak run io.github.vikdevelop.SaveDesktop --save-now
-     ```
+- pokud máte SaveDesktop nainstalovaný jako Snap nebo nativní balíček, použijte: 
+  ```
+  saveesktop --save-now
+  ```
 
-- if you have SaveDesktop installed as a Snap or native package, use:
-     ```
-     savedesktop --save-now
-     ```
+Při použití této metody se používají parametry z grafického uživatelského rozhraní, konkrétně parametry z režimu pravidelného ukládání, jako je formát názvu souboru a vybraná složka pro pravidelné ukládání souborů. Pomocí této metody můžete konfiguraci uložit kdykoli chcete, bez ohledu na zvolený interval periodického ukládání.
 
-When using this method, it uses parameters from the GUI, specifically parameters from the periodic saving mode, such as filename format and selected folder for periodic saving files. You can save the configuration with this method whenever you want, regardless of the selected periodic saving interval.
-
-## Importing configuration
+## Import konfigurace
 
 **Tato funkce je k dispozici od verze: `3.2.2`**
 
