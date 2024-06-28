@@ -1,1 +1,1 @@
-[< Kezdőlap](https://github.com/vikdevelop/SaveDesktop/wiki/Home-hu)
+The documentation for this application has been moved to https://vikdevelop.github.io/SaveDesktop/wiki/

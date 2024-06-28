@@ -1,1 +1,1 @@
-[< 主页](https://github.com/vikdevelop/SaveDesktop/wiki/Home-zh_Hans)
+The documentation for this application has been moved to https://vikdevelop.github.io/SaveDesktop/wiki/
